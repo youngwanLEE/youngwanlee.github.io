@@ -24,8 +24,14 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 
 I'm **Youngwan**, a _senior researcher_ at [ETRI](https://www.etri.re.kr/eng/main/main.etri) and _Ph.D student_ in Graduate school of [AI](https://gsai.kaist.ac.kr/) at [KAIST](https://www.kaist.ac.kr/en/), where I'm advised by Prof. [Sung Ju Hwang](http://www.sungjuhwang.com/) in the [Machine Learning and Artificial Intelligence (MLAI)](https://www.mlai-kaist.com/) lab. I received my B.S and M.S. degrees at Inha University in 2015 and 2017, respectively, advised by [Hakil Kim](https://vision.inha.ac.kr/).
-My research interest is how computers understand the world, including efficient 2D/3D neural network design, object detection, instance segmentation, semantic segmentation, and video classification 🖥️🌏. Besides, I have explored Vision Transformer architecture and self-supervised learning.
-Recently, I have focused on multimodal learning, including text-image generation and safety for vision-language models.
+
+**Research.** *I build multimodal foundation models that see, reason, and act reliably in the real world — and learn to improve themselves.*
+
+- 🔁 **Self-improving multimodal models**: label-free reinforcement learning in which a vision-language model generates, solves, and verifies its own problems ([Trinity](https://arxiv.org/abs/2610.04469)).
+- 🛡️ **Safe and reliable multimodal agents**: holistic safety benchmarking and modeling for VLMs ([HoliSafe](https://youngwanlee.github.io/holisafe/)), robustness of GUI agents to on-screen popup dialogs ([PopupBench](https://openreview.net/forum?id=JxdrzkZn7V)), compositional spatial reasoning ([MultihopSpatial](https://youngwanlee.github.io/multihopspatial/)), and out-of-distribution video understanding ([VideoICL](https://arxiv.org/abs/2412.02186)).
+- 📊 **Data and evaluation**: benchmarks and training data that expose where multimodal models and agents fail ([HoliSafe](https://huggingface.co/datasets/etri-vilab/holisafe-bench), [MultihopSpatial](https://huggingface.co/datasets/etri-vilab/MultihopSpatial), [PopupBench](https://openreview.net/forum?id=JxdrzkZn7V), [MA-EgoQA](https://ma-egoqa.github.io/)).
+- ⚡ **Efficient AI**: memory-efficient text-to-image diffusion models ([KOALA](https://youngwanlee.github.io/KOALA/), [DiT-Pruner](https://green-fomo.github.io/ECCV2024/static/papers/14.pdf)), model compression ([PC-LoRA](https://arxiv.org/abs/2406.09117)), and efficient attention and long-context serving for Transformers ([STTABT](https://openreview.net/forum?id=VV0hSE8AxCw), [HiP-Attention](https://openreview.net/forum?id=PTcMzQgKmn), [Cascading KV Cache](https://openreview.net/forum?id=dSneEp59yX)).
+- 👁️ **Visual perception**: efficient backbones ([VoVNet](https://arxiv.org/abs/1904.09730), [VoV3D](https://arxiv.org/abs/2012.00317), [MPViT](https://arxiv.org/abs/2112.11010)), real-time instance segmentation ([CenterMask](https://arxiv.org/abs/1911.06667)), and self-supervised representation learning ([RC-MAE](https://openreview.net/forum?id=7sn6Vxp92xV), [EVEREST](https://arxiv.org/abs/2211.10636)).
 
 I aspire to practice [Slow Science](http://slow-science.org/).
 
@@ -46,10 +52,21 @@ I aspire to practice [Slow Science](http://slow-science.org/).
 # 📚 Publications 
 [Google Scholar full list](https://scholar.google.com/citations?user=EqemKYsAAAAJ&hl)
 
+* ## PopupBench: Diagnosing Popup Blindness in Vision–Language GUI Agents <br>
+    <span class="co">Chan Hur\*, Youngjae Lee\*, Hyeyoung Park, Hyung Wook Noh,</span> **Youngwan Lee**<sup>†</sup> <br>
+    *:equal contribtion, †:corresponding author <br>
+    Conference on Neural Information Processing Systems (<span style="color:darkred">**NeurIPS**</span>) 2026 Workshop on Interpreting Agent Behavior (IAB) <br>
+   [[paper]](https://openreview.net/forum?id=JxdrzkZn7V)
+
+* ## Trinity: Self-Evolving Vision-Language Models with a Self-Verifier <br>
+    **Youngwan Lee**, <span class="co">Yong-Ju Lee, Sung Ju Hwang</span> <br>
+    Conference on Neural Information Processing Systems (<span style="color:darkred">**NeurIPS**</span>) 2026 Workshop on Agentic AI for Biological Discovery (AgenticLS) <br>
+   [[paper]](https://arxiv.org/abs/2610.04469) / [[OpenReview]](https://openreview.net/forum?id=bYAf281dZF) / [[Model]](https://huggingface.co/etri-vilab/Trinity-Qwen3-VL-8B-OmniScience)
+
 * ## MultihopSpatial: Multi-hop Compositional Spatial Reasoning Benchmark for Vision-Language Model <br>
     **Youngwan Lee\***, <span class="co"> Sujin Jang\*, Yoorhim Cho, Seunghwan Lee, Yong-Ju Lee, Sung Ju Hwang</span> <br>
     *:equal contribtion <br>
-        European Conference on Computer Vision (<span style="color:darkred">**ECCV**</span>) 2026 <br>
+    European Conference on Computer Vision (<span style="color:darkred">**ECCV**</span>) 2026 <br>
    [[Project page]](https://youngwanlee.github.io/multihopspatial/) / [[paper]](https://arxiv.org/abs/2603.18892) / [[Dataset]](https://huggingface.co/datasets/etri-vilab/MultihopSpatial) / [[Model]](https://huggingface.co/etri-vilab/MultiHopSpatial-Qwen3-VL-4B-Instruct) / [[code]](https://github.com/youngwanLEE/multihopspatial)
 
 * ## MA-EgoQA: Question Answering over Egocentric Videos from Multiple Embodied Agents<br>

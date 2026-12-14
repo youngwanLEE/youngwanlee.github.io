@@ -29,6 +29,7 @@ author:
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=EqemKYsAAAAJ&hl"
   email            : "yw.lee@etri.re.kr"
+  cv               : "/files/Youngwan_Lee_CV.pdf"
   researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :
@@ -67,6 +68,7 @@ include:
 exclude:
   - docs
   - google_scholar_crawler
+  - cv
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
