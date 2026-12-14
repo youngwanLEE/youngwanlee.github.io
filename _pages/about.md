@@ -25,7 +25,7 @@ redirect_from:
 
 I'm **Youngwan**, a _senior researcher_ at [ETRI](https://www.etri.re.kr/eng/main/main.etri) and _Ph.D student_ in Graduate school of [AI](https://gsai.kaist.ac.kr/) at [KAIST](https://www.kaist.ac.kr/en/), where I'm advised by Prof. [Sung Ju Hwang](http://www.sungjuhwang.com/) in the [Machine Learning and Artificial Intelligence (MLAI)](https://www.mlai-kaist.com/) lab. I received my B.S and M.S. degrees at Inha University in 2015 and 2017, respectively, advised by [Hakil Kim](https://vision.inha.ac.kr/).
 
-**Research.** *I build multimodal foundation models that see, reason, and act reliably in the real world — and learn to improve themselves.*
+**Research Statement.** *I build multimodal foundation models that see, reason, and act reliably in the real world — and learn to improve themselves.* Building on my earlier work in efficient visual perception, I now focus on vision-language models and agents: making them safe and reliable, measuring where they fail, and training them to improve from their own feedback.
 
 - 🔁 **Self-improving multimodal models**: label-free reinforcement learning in which a vision-language model generates, solves, and verifies its own problems ([Trinity](https://arxiv.org/abs/2610.04469)).
 - 🛡️ **Safe and reliable multimodal agents**: holistic safety benchmarking and modeling for VLMs ([HoliSafe](https://youngwanlee.github.io/holisafe/)), robustness of GUI agents to on-screen popup dialogs ([PopupBench](https://openreview.net/forum?id=JxdrzkZn7V)), compositional spatial reasoning ([MultihopSpatial](https://youngwanlee.github.io/multihopspatial/)), and out-of-distribution video understanding ([VideoICL](https://arxiv.org/abs/2412.02186)).

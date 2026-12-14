@@ -162,7 +162,7 @@
 \section{\textbf{Research Statement}}
 \vspace{1mm}
 \small{
-\textit{I build multimodal foundation models that see, reason, and act reliably in the real world---and learn to improve themselves.}
+\textit{I build multimodal foundation models that see, reason, and act reliably in the real world---and learn to improve themselves.} Building on my earlier work in efficient visual perception, I now focus on vision-language models and agents: making them safe and reliable, measuring where they fail, and training them to improve from their own feedback.
 \begin{itemize}[leftmargin=*, labelsep=1mm, itemsep=0mm, topsep=1mm]
 \item \textbf{Self-improving multimodal models.} Label-free reinforcement learning in which a vision-language model generates, solves, and verifies its own problems [\pr{W.6}].
 \item \textbf{Safe and reliable multimodal agents.} Holistic safety benchmarking and modeling for VLMs [\pr{C.17}], robustness of GUI agents to on-screen popup dialogs [\pr{W.7}],
@@ -221,14 +221,29 @@
 \resumeSubHeadingListEnd
 \vspace{-6mm}
 
-\section{\textbf{Open Source}}
+\section{\textbf{Datasets and Benchmarks}}
 \vspace{1mm}
 \small{
 \begin{itemize}[leftmargin=*, labelsep=1mm, itemsep=0mm, topsep=0mm]
-\item \textbf{Models and datasets} on Hugging Face (\href{https://huggingface.co/etri-vilab}{etri-vilab}): HoliSafe, MultihopSpatial, and Trinity models and benchmarks.
+\item \href{https://huggingface.co/datasets/etri-vilab/holisafe-bench}{\textbf{HoliSafe-Bench}}: holistic safety benchmark for vision-language models over safe and unsafe image--text inputs [\pr{C.17}].
+\item \href{https://huggingface.co/datasets/etri-vilab/MultihopSpatial}{\textbf{MultihopSpatial}}: multi-hop compositional spatial reasoning benchmark for vision-language models [\pr{C.18}].
+\item \href{https://openreview.net/forum?id=JxdrzkZn7V}{\textbf{PopupBench}}: benchmark of GUI-agent robustness to task-related and unrelated popup dialogs on desktop and web screens [\pr{W.7}].
+\item \href{https://huggingface.co/datasets/KangsanKim71/MA-EgoQA}{\textbf{MA-EgoQA}}: question answering over egocentric videos from multiple embodied agents [\pr{A.1}].
+\end{itemize}
+}
+\vspace{-2mm}
+
+\section{\textbf{Open-Source Code and Models}}
+\vspace{1mm}
+\small{
+\begin{itemize}[leftmargin=*, labelsep=1mm, itemsep=0mm, topsep=0mm]
+\item \textbf{Models} on Hugging Face (\href{https://huggingface.co/etri-vilab}{etri-vilab}):
+  \href{https://huggingface.co/collections/etri-vilab/safe-vlms}{safety-tuned VLMs (HoliSafe)},
+  \href{https://huggingface.co/etri-vilab/MultiHopSpatial-Qwen3-VL-4B-Instruct}{MultihopSpatial}, and
+  \href{https://huggingface.co/etri-vilab/Trinity-Qwen3-VL-8B-OmniScience}{Trinity} models.
 \item \textbf{VoVNet} backbone integrated into \href{https://huggingface.co/docs/timm/models/ese-vovnet}{timm}; Detectron2 implementations of
   \href{https://github.com/youngwanLEE/vovnet-detectron2}{VoVNet} and \href{https://github.com/youngwanLEE/centermask2}{CenterMask}.
-\item Official code for \href{https://github.com/youngwanLEE/MPViT}{MPViT}, \href{https://github.com/youngwanLEE/rc-mae}{RC-MAE}, \href{https://github.com/youngwanLEE/sdxl-koala}{KOALA},
+\item \textbf{Official code} for \href{https://github.com/youngwanLEE/MPViT}{MPViT}, \href{https://github.com/youngwanLEE/rc-mae}{RC-MAE}, \href{https://github.com/youngwanLEE/sdxl-koala}{KOALA},
   \href{https://github.com/youngwanLEE/holisafe}{HoliSafe}, and \href{https://github.com/youngwanLEE/multihopspatial}{MultihopSpatial}
   (\href{https://github.com/youngwanLEE}{github.com/youngwanLEE}).
 \end{itemize}
