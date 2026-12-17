@@ -30,7 +30,7 @@
 [hidden] { display: none !important; }
 html {
   // Keep the original type scale through laptop widths, then grow with the page.
-  font-size: clamp(100%, calc(0.2rem + 0.92vw), 167.5%);
+  font-size: clamp(100%, calc(0.2rem + 0.8625vw), 158%);
   --header-height: 4.625rem;
   scroll-padding-top: var(--header-height);
 }
@@ -69,7 +69,7 @@ button { padding: 0; background: none; border: 0; }
 }
 .wrap {
   width: calc(100% - 96px);
-  max-width: clamp(1110px, 80%, 2048px);
+  max-width: clamp(1110px, 75%, 1920px);
   margin-inline: auto;
 }
 .skip { position: fixed; top: -100px; left: 20px; background: white; padding: 8px; z-index: 3; }
