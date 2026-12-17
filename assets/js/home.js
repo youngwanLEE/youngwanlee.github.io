@@ -1,5 +1,6 @@
 const menu = document.querySelector('#menu');
 const navigation = document.querySelector('#navigation');
+const header = document.querySelector('header');
 const navLinks = [...navigation.querySelectorAll('a')];
 const sections = navLinks.map(link => document.getElementById(link.hash.slice(1)));
 
@@ -22,8 +23,9 @@ document.addEventListener('keydown', event => {
 
 function highlightSection() {
   const atEnd = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
+  const activeTop = header.offsetHeight * 1.5;
   const index = atEnd ? sections.length - 1 : sections.reduce((current, section, i) =>
-    section.getBoundingClientRect().top <= 115 ? i : current, 0);
+    section.getBoundingClientRect().top <= activeTop ? i : current, 0);
   if (!navLinks[index].hasAttribute('aria-current')) {
     navLinks.forEach(link => link.removeAttribute('aria-current'));
     navLinks[index].setAttribute('aria-current', 'location');
