@@ -1,0 +1,10 @@
+{%- assign parts = include.name | split: ' Workshop on ' -%}
+{%- if type == 'C' or type == 'W' -%}
+  {{ parts.first | escape | replace_first: '(', '(<strong>' | replace_first: ')', '</strong>)' }}
+{%- else -%}
+  {{ parts.first | escape }}
+{%- endif -%}
+{% if parts.size > 1 %}
+  {% if paper.workshop_url %}<a href="{{ paper.workshop_url | escape }}">{% endif %}Workshop on {{ parts.last | escape }}{% if paper.workshop_url %}</a>{% endif %}
+{% endif %}
+{{ paper.year }}

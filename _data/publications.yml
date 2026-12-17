@@ -1,0 +1,573 @@
+# Newest first. Keep IDs stable and use the next number within C, J, W or P.
+# Authors use * for equal contribution and † for correspondence.
+# The citation mapping contains publication metadata that differs from the display or adds bibliographic detail.
+- id: W7
+  year: 2026
+  bibkey: hur2026popupbench
+  title: 'PopupBench: Diagnosing Popup Blindness in Vision–Language GUI Agents'
+  authors: Chan Hur*, Youngjae Lee*, Hyeyoung Park, Hyung Wook Noh, Youngwan Lee†
+  venue: Advances in Neural Information Processing Systems (NeurIPS) Workshop on Interpreting Agent Behavior (IAB)
+  workshop_url: https://iab-agents.github.io/accepted-papers/
+  citation:
+    entry: misc
+  topic: Multimodal agents
+  keywords:
+    - GUI Agents
+    - Popup Blindness
+    - Vision-Language Models
+  paper: https://openreview.net/forum?id=JxdrzkZn7V
+
+- id: W6
+  year: 2026
+  bibkey: lee2026trinity
+  title: 'Trinity: Self-Evolving Vision-Language Models with a Self-Verifier'
+  authors: Youngwan Lee, Yong-Ju Lee, Sung Ju Hwang
+  venue: Advances in Neural Information Processing Systems (NeurIPS) Workshop on Agentic AI for Biological Discovery (AgenticLS)
+  workshop_url: https://agenticls.github.io/
+  citation:
+    entry: misc
+  topic: Multimodal agents
+  keywords:
+    - Self-Improvement
+    - Reinforcement Learning
+    - Self-Verification
+  paper: https://arxiv.org/abs/2610.04469
+  links:
+    OpenReview: https://openreview.net/forum?id=bYAf281dZF
+    Model: https://huggingface.co/etri-vilab/Trinity-Qwen3-VL-8B-OmniScience
+
+- id: C18
+  year: 2026
+  bibkey: lee2026multihopspatial
+  title: 'MultihopSpatial: Multi-hop Compositional Spatial Reasoning Benchmark for Vision-Language Model'
+  authors: Youngwan Lee*, Soojin Jang*, Yoorhim Cho, Seunghwan Lee, Yong-Ju Lee, Sung Ju Hwang
+  venue: European Conference on Computer Vision (ECCV)
+  citation:
+    venue: Computer Vision -- ECCV 2026
+    pages: 580--598
+    doi: 10.1007/978-3-032-37447-9_32
+  topic: Data and evaluation
+  keywords:
+    - Spatial Reasoning
+    - Vision-Language Models
+    - Benchmarking
+  paper: https://arxiv.org/abs/2603.18892
+  links:
+    Code: https://github.com/youngwanLEE/multihopspatial
+    Project: https://youngwanlee.github.io/multihopspatial/
+    Dataset: https://huggingface.co/datasets/etri-vilab/MultihopSpatial
+    Model: https://huggingface.co/etri-vilab/MultiHopSpatial-Qwen3-VL-4B-Instruct
+
+- id: P1
+  year: 2026
+  bibkey: kim2026maegoqa
+  title: 'MA-EgoQA: Question Answering over Egocentric Videos from Multiple Embodied Agents'
+  authors: Kangsan Kim, Yanlai Yang, Suji Kim, Woongyeong Yeo, Youngwan Lee, Mengye Ren, Sung Ju Hwang
+  venue: arXiv preprint arXiv:2603.09827
+  topic: Data and evaluation
+  keywords:
+    - Egocentric Video
+    - Question Answering
+    - Multi-Agent Systems
+  paper: https://arxiv.org/abs/2603.09827
+  links:
+    Code: https://github.com/KangsanKim07/MA-EgoQA
+    Project: https://ma-egoqa.github.io/
+    Dataset: https://huggingface.co/datasets/KangsanKim71/MA-EgoQA
+
+- id: C17
+  year: 2026
+  title: 'HoliSafe: Holistic Safety Benchmarking and Modeling for Vision-Language Model'
+  authors: Youngwan Lee, Kangsan Kim, Kwanyong Park, Ilchae Jung, Soojin Jang, Seanie Lee, Yong-Ju Lee, Sung Ju Hwang
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Findings
+  # https://openaccess.thecvf.com/content/CVPR2026F/html/Lee_HoliSafe_Holistic_Safety_Benchmarking_and_Modeling_for_Vision-Language_Model_CVPRF_2026_paper.html
+  bibtex: |-
+    @InProceedings{Lee_2026_CVPR,
+        author    = {Lee, Youngwan and Kim, Kangsan and Park, Kwanyong and Jung, Ilchae and Jang, Soojin and Lee, Seanie and Lee, Yong-Ju and Hwang, Sung Ju},
+        title     = {HoliSafe: Holistic Safety Benchmarking and Modeling for Vision-Language Model},
+        booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Findings},
+        month     = {June},
+        year      = {2026},
+        pages     = {5989-5998}
+    }
+  topic: Data and evaluation
+  keywords:
+    - Multimodal Safety
+    - Vision-Language Models
+    - Benchmarking
+  paper: https://arxiv.org/abs/2506.04704
+  links:
+    Code: https://github.com/youngwanLEE/holisafe
+    Project: https://youngwanlee.github.io/holisafe/
+    Dataset: https://huggingface.co/datasets/etri-vilab/holisafe-bench
+    Model: https://huggingface.co/collections/etri-vilab/safe-vlms
+
+- id: W8
+  year: 2025
+  bibkey: na2025sia
+  title: 'SIA: Enhancing Safety via Intent Awareness for Vision-Language Models'
+  authors: Youngjin Na*, Sangheon Jeong*, Youngwan Lee*, Jian Lee, Dawoon Jeong, Youngman Kim
+  venue: International Conference on Computer Vision (ICCV) Workshop on Safe and Trustworthy Multimodal AI Systems (SaFeMM-AI)
+  workshop_url: https://safemmai.github.io/
+  citation:
+    entry: misc
+  topic: Multimodal agents
+  keywords:
+    - Multimodal Safety
+    - Intent Awareness
+    - Vision-Language Models
+  paper: https://arxiv.org/abs/2507.16856
+
+- id: C16
+  year: 2025
+  bibkey: kim2025videoicl
+  title: 'VideoICL: Confidence-based Iterative In-context Learning for Out-of-Distribution Video Understanding'
+  authors: Kangsan Kim*, Geon Park*, Youngwan Lee, Woongyeong Yeo, Sung Ju Hwang
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  citation:
+    venue: 2025 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+    pages: 3295--3305
+    doi: 10.1109/CVPR52734.2025.00313
+  topic: Multimodal agents
+  keywords:
+    - Video Understanding
+    - In-Context Learning
+    - Distribution Shift
+  paper: https://arxiv.org/abs/2412.02186
+  links:
+    Code: https://github.com/KangsanKim07/VideoICL
+    Poster: https://www.dropbox.com/scl/fi/y8k2ibj7gptq1cnrmyc67/videoicl_cvpr25_poster.pdf?rlkey=gh8h20f9xgjhh24wqqijiwc8l&st=2eajus6r&dl=0
+
+- id: C15
+  year: 2025
+  bibkey: lee2025hipattention
+  title: A Training-Free Sub-quadratic Cost Transformer Model Serving Framework with Hierarchically Pruned Attention
+  authors: Heejun Lee*, Geon Park*, Youngwan Lee*, Jaduk Suh*, Jina Kim, Wonyong Jeong, Bumsik Kim, Hyemin Lee, Myeongjae Jeon, Sung Ju Hwang
+  venue: International Conference on Learning Representations (ICLR)
+  citation:
+    venue: International Conference on Learning Representations
+    volume: 2025
+    pages: 1280--1325
+    url: https://proceedings.iclr.cc/paper_files/paper/2025/file/043f0503c4f652c737add3690aa5d12c-Paper-Conference.pdf
+  topic: Efficient AI
+  keywords:
+    - HiP-Attention
+    - Sparse Attention
+    - Long Context
+    - Efficient AI
+  paper: https://openreview.net/forum?id=PTcMzQgKmn
+  links:
+    Code: https://github.com/DeepAuto-AI/hip-attention
+
+- id: C14
+  year: 2025
+  bibkey: willette2025cascading
+  title: Training Free Exponential Context Extension via Cascading KV Cache
+  authors: Jeffrey Willette, Heejun Lee, Youngwan Lee, Myeongjae Jeon, Sung Ju Hwang
+  venue: International Conference on Learning Representations (ICLR)
+  citation:
+    venue: International Conference on Learning Representations
+    volume: 2025
+    pages: 9156--9175
+    url: https://proceedings.iclr.cc/paper_files/paper/2025/file/19a567abaec3990cb40d7a013556fecd-Paper-Conference.pdf
+    authors: Jeff Willette, Heejun Lee, Youngwan Lee, Myeongjae Jeon, Sung Ju Hwang
+  topic: Efficient AI
+  keywords:
+    - KV Cache
+    - Long Context
+    - Efficient Inference
+    - Efficient AI
+  paper: https://openreview.net/forum?id=dSneEp59yX
+  links:
+    Code: https://github.com/jeffwillette/cascading_kv_cache
+
+- id: C13
+  year: 2024
+  bibkey: lee2024koala
+  title: 'KOALA: Empirical Lessons Toward Memory-Efficient and Fast Diffusion Models for Text-to-Image Synthesis'
+  authors: Youngwan Lee, Kwanyong Park, Yoorhim Cho, Yong-Ju Lee, Sung Ju Hwang
+  venue: Advances in Neural Information Processing Systems (NeurIPS)
+  also: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshop on Generative Models for Computer Vision
+  workshop_url: https://generative-vision.github.io/workshop-CVPR-24/
+  citation:
+    venue: Advances in Neural Information Processing Systems
+    volume: 37
+    pages: 51597--51633
+    doi: 10.52202/079017-1634
+  topic: Generative models
+  keywords:
+    - Diffusion Models
+    - Text-to-Image
+    - Memory Efficiency
+    - Efficient AI
+  paper: https://arxiv.org/abs/2312.04005
+  links:
+    Code: https://github.com/youngwanLEE/sdxl-koala
+    Project: https://youngwanlee.github.io/KOALA/
+    OpenReview: https://openreview.net/forum?id=KNDUBpWV9b
+    Poster: https://www.dropbox.com/scl/fi/pg5364swonj14h3yzdlce/poster_koala_final_2.pdf?rlkey=q15vao7myr1l8sgv2292ip5m2&st=hcqwggpb&dl=0
+
+- id: W5
+  year: 2024
+  bibkey: lee2024ditpruner
+  title: 'DiT-Pruner: Pruning Diffusion Transformer Models for Text-to-Image Synthesis Using Human Preference Scores'
+  authors: Youngwan Lee, Yong-Ju Lee, Sung Ju Hwang
+  venue: European Conference on Computer Vision (ECCV) Workshop on Green Foundation Models
+  workshop_url: https://green-fomo.github.io/ECCV2024/accepted.html
+  citation:
+    entry: misc
+    note: Extended abstract
+  topic: Generative models
+  keywords:
+    - Diffusion Transformers
+    - Pruning
+    - Human Preferences
+    - Efficient AI
+  paper: https://green-fomo.github.io/ECCV2024/static/papers/14.pdf
+
+- id: W4
+  year: 2024
+  bibkey: hwang2024pclora
+  title: 'PC-LoRA: Low-Rank Adaptation for Progressive Model Compression with Knowledge Distillation'
+  authors: Injoon Hwang*, HaeWon Park*, Youngwan Lee*, Jooyoung Yang, SunJae Maeng
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshop on Transformers for Vision (T4V)
+  workshop_url: https://sites.google.com/view/t4v-cvpr24/papers
+  spotlight: true
+  citation:
+    entry: misc
+  topic: Efficient AI
+  keywords:
+    - Low-Rank Adaptation
+    - Model Compression
+    - Knowledge Distillation
+    - Efficient AI
+  paper: https://arxiv.org/abs/2406.09117
+
+- id: C12
+  year: 2024
+  bibkey: hwang2024everest
+  title: 'EVEREST: Efficient Masked Video Autoencoder by Removing Redundant Spatiotemporal Tokens'
+  authors: Sunil Hwang*, Jaehong Yoon*, Youngwan Lee*, Sung Ju Hwang
+  venue: International Conference on Machine Learning (ICML)
+  also: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshop on Transformers for Vision (T4V)
+  workshop_url: https://sites.google.com/view/t4v-cvpr24/papers
+  spotlight: true
+  citation:
+    venue: Proceedings of the 41st International Conference on Machine Learning
+    series: Proceedings of Machine Learning Research
+    volume: 235
+    pages: 20889--20907
+    url: https://proceedings.mlr.press/v235/hwang24d.html
+  topic: Visual perception
+  keywords:
+    - Video Representation Learning
+    - Masked Autoencoders
+    - Token Pruning
+    - Self-Supervised Learning
+    - Efficient AI
+  paper: https://arxiv.org/abs/2211.10636
+
+- id: J2
+  year: 2024
+  bibkey: ahn2024dynamic
+  title: 'Dynamic and Super-Personalized Media Ecosystem Driven by Generative AI: Unpredictable Plays Never Repeating the Same'
+  authors: Sungjun Ahn, Hyun-Jeong Yim, Youngwan Lee, Sung-Ik Park
+  venue: IEEE Transactions on Broadcasting
+  citation:
+    volume: '70'
+    pages: 980--994
+    number: '3'
+    doi: 10.1109/TBC.2024.3380474
+  topic: Generative models
+  keywords:
+    - Generative AI
+    - Personalization
+    - Broadcasting
+  paper: https://ieeexplore.ieee.org/abstract/document/10506327
+
+- id: W3
+  year: 2023
+  bibkey: lee2023visualizing
+  title: Visualizing the loss landscape of Self-supervised Vision Transformer
+  authors: Youngwan Lee, Jeffrey Willette, Jonghee Kim, Sung Ju Hwang
+  venue: Advances in Neural Information Processing Systems (NeurIPS) Workshop on Self-Supervised Learning - Theory and Practice
+  workshop_url: https://sslneurips23.github.io/pages/accepted-paper.html
+  citation:
+    entry: misc
+    note: Preprint posted in 2024
+  topic: Visual perception
+  keywords:
+    - Loss Landscape
+    - Self-Supervised Learning
+    - Vision Transformers
+  paper: https://arxiv.org/abs/2405.18042
+
+- id: C11
+  year: 2023
+  bibkey: lee2023exploring
+  title: Exploring the Role of Mean Teachers in Self-supervised Masked Auto-Encoders
+  authors: Youngwan Lee*, Jeffrey Willette*, Jonghee Kim, Juho Lee, Sung Ju Hwang
+  venue: International Conference on Learning Representations (ICLR)
+  citation:
+    venue: International Conference on Learning Representations
+  topic: Visual perception
+  keywords:
+    - RC-MAE
+    - Mean Teacher
+    - Masked Autoencoders
+    - Self-Supervised Learning
+  paper: https://openreview.net/forum?id=7sn6Vxp92xV
+  links:
+    Code: https://github.com/youngwanLEE/rc-mae
+    Poster: https://www.dropbox.com/s/mqwdgckil89qh8e/rcmae_poster_final.pdf
+    Slides: https://docs.google.com/presentation/d/1OoN67hRpyQybe2QcwBX0h1Urq4g40zVrD9lX3AlQgPs/edit?usp=sharing
+
+- id: C10
+  year: 2023
+  bibkey: lee2023sparse
+  title: Sparse Token Transformer with Attention Back Tracking
+  authors: Heejun Lee, Minki Kang, Youngwan Lee, Sung Ju Hwang
+  venue: International Conference on Learning Representations (ICLR)
+  citation:
+    venue: International Conference on Learning Representations
+  topic: Efficient AI
+  keywords:
+    - STTABT
+    - Token Sparsity
+    - Attention Back Tracking
+    - Efficient AI
+  paper: https://openreview.net/forum?id=VV0hSE8AxCw
+  links:
+    Poster: https://www.dropbox.com/s/v15asq628iyt0x9/sparse_token_poster.pdf
+    Slides: https://docs.google.com/presentation/d/1BPplZugqLyhp2Posig0K62CeTn6DaiALx4D2g0PIt8U/edit#slide=id.p
+
+- id: C9
+  year: 2022
+  bibkey: lee2022mpvit
+  title: 'MPViT: Multi-Path Vision Transformer for Dense Prediction'
+  authors: Youngwan Lee, Jonghee Kim, Jeffrey Willette, Sung Ju Hwang
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  citation:
+    venue: 2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+    pages: 7277--7286
+    doi: 10.1109/CVPR52688.2022.00714
+  topic: Visual perception
+  keywords:
+    - Vision Transformers
+    - Dense Prediction
+    - Multi-Scale Features
+    - Visual Representation Learning
+    - Efficient AI
+  paper: https://arxiv.org/abs/2112.11010
+  links:
+    Code: https://github.com/youngwanLEE/MPViT
+    Poster: https://www.dropbox.com/s/56tdh4fmxkm04u9/%5Bfinal%5D%5Bmpvit_poster%5D.pdf
+    Slides: https://www.dropbox.com/s/1jclnrdlex07yn6/mpvit_presentation.pdf
+
+- id: W2
+  year: 2022
+  bibkey: lee2022localization
+  title: Localization Uncertainty Estimation for Anchor-Free Object Detection
+  authors: Youngwan Lee, Joong-Won Hwang, Hyung-Il Kim, Kimin Yun, Yongjin Kwon, Yuseok Bae, Sung Ju Hwang
+  venue: European Conference on Computer Vision (ECCV) Workshop on Uncertainty Quantification for Computer Vision
+  workshop_url: https://uncv2022.github.io/papers
+  citation:
+    venue: Computer Vision -- ECCV 2022 Workshops
+    year: 2023
+    pages: 27--42
+    doi: 10.1007/978-3-031-25085-9_2
+  topic: Visual perception
+  keywords:
+    - Object Detection
+    - Uncertainty Estimation
+    - Anchor-Free Detection
+  paper: https://arxiv.org/abs/2006.15607
+  links:
+    Code: https://github.com/youngwanLEE/UAD
+    Poster: https://www.dropbox.com/s/rxwgveiy7l0isnh/poster.pdf
+    Slides: https://www.dropbox.com/s/ijp3nofi57jbhbr/uad_presentation.pdf
+
+- id: J1
+  year: 2021
+  bibkey: lee2021diverse
+  title: Diverse Temporal Aggregation and Depthwise Spatiotemporal Factorization for Efficient Video Classification
+  authors: Youngwan Lee, Hyung-Il Kim, Kimin Yun, Jinyoung Moon
+  venue: IEEE Access
+  citation:
+    volume: '9'
+    pages: 163054--163064
+    doi: 10.1109/ACCESS.2021.3132916
+  topic: Visual perception
+  keywords:
+    - VoV3D
+    - Video Classification
+    - Temporal Aggregation
+    - Efficient AI
+  paper: https://arxiv.org/abs/2012.00317
+  links:
+    Code: https://github.com/youngwanLEE/VoV3D
+
+- id: C8
+  year: 2021
+  bibkey: hwang2021adversarial
+  title: Adversarial Training With Stochastic Weight Average
+  authors: Joong-won Hwang, Youngwan Lee, Sungchan Oh, Yuseok Bae
+  venue: IEEE International Conference on Image Processing (ICIP)
+  citation:
+    venue: 2021 IEEE International Conference on Image Processing (ICIP)
+    pages: 814--818
+    doi: 10.1109/ICIP42928.2021.9506548
+  topic: Visual perception
+  keywords:
+    - Adversarial Training
+    - Stochastic Weight Averaging
+    - Robustness
+  paper: https://ieeexplore.ieee.org/abstract/document/9506548
+
+- id: C7
+  year: 2020
+  bibkey: bae2020antilitter
+  title: Anti-Litter Surveillance based on Person Understanding via Multi-Task Learning
+  authors: Kangmin Bae*, Kimin Yun*, Hyung-Il Kim, Youngwan Lee, Jongyoul Park
+  venue: British Machine Vision Conference (BMVC)
+  citation:
+    venue: Proceedings of the British Machine Vision Conference 2020
+    doi: 10.5244/C.34.79
+  topic: Visual perception
+  keywords:
+    - Person Understanding
+    - Multi-Task Learning
+    - Video Surveillance
+    - Efficient AI
+  paper: https://www.bmva-archive.org.uk/bmvc/2020/assets/papers/0279.pdf
+
+- id: C6
+  year: 2020
+  bibkey: lee2020centermask
+  title: 'CenterMask: Real-Time Anchor-Free Instance Segmentation'
+  authors: Youngwan Lee, Jongyoul Park†
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+  citation:
+    venue: 2020 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+    pages: 13903--13912
+    doi: 10.1109/CVPR42600.2020.01392
+  topic: Visual perception
+  keywords:
+    - Instance Segmentation
+    - Real-Time Detection
+    - Anchor-Free Detection
+    - Efficient AI
+  paper: https://arxiv.org/abs/1911.06667
+  links:
+    Code: https://github.com/youngwanLEE/CenterMask
+    Detectron2: https://github.com/youngwanLEE/centermask2
+
+- id: W1
+  year: 2019
+  bibkey: lee2019energy
+  title: An Energy and GPU-Computation Efficient Backbone Network for Real-Time Object Detection
+  authors: Youngwan Lee*, Joong-won Hwang*, Sangrok Lee, Yuseok Bae, Jongyoul Park
+  venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshop on Compact and Efficient Feature Representation and Learning in Computer Vision
+  citation:
+    venue: 2019 IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)
+    pages: 752--760
+    doi: 10.1109/CVPRW.2019.00103
+  topic: Efficient AI
+  keywords:
+    - VoVNet
+    - Real-Time Object Detection
+    - Efficient Backbones
+    - Visual Representation Learning
+    - Efficient AI
+  paper: https://arxiv.org/abs/1904.09730
+  links:
+    Code: https://github.com/youngwanLEE/vovnet-detectron2
+    timm: https://huggingface.co/docs/timm/models/ese-vovnet
+
+- id: C5
+  year: 2017
+  bibkey: kim2017domain
+  title: Domain-specific Data Augmentation for On-road Object Detection based on a Deep Neural Network
+  authors: Hui Eun Kim, Youngwan Lee, Hakil Kim, Xuenan Cui
+  venue: IEEE Intelligent Vehicles Symposium (IV)
+  citation:
+    venue: 2017 IEEE Intelligent Vehicles Symposium (IV)
+    pages: 103--108
+    doi: 10.1109/IVS.2017.7995705
+  topic: Visual perception
+  keywords:
+    - Data Augmentation
+    - Object Detection
+    - Autonomous Driving
+  paper: https://doi.org/10.1109/IVS.2017.7995705
+
+- id: C4
+  year: 2017
+  bibkey: lee2017wide
+  title: Wide-Residual-Inception Networks for Real-time Object Detection
+  authors: Youngwan Lee, Huieun Kim, Eunsoo Park, Xuenan Cui, Hakil Kim
+  venue: IEEE Intelligent Vehicles Symposium (IV)
+  citation:
+    venue: 2017 IEEE Intelligent Vehicles Symposium (IV)
+    pages: 758--764
+    doi: 10.1109/IVS.2017.7995808
+  topic: Visual perception
+  keywords:
+    - Real-Time Object Detection
+    - Residual Networks
+    - Inception
+    - Efficient AI
+  paper: https://doi.org/10.1109/IVS.2017.7995808
+
+- id: C3
+  year: 2016
+  bibkey: kim2016integration
+  title: Integration of Vehicle and Lane Detection for Forward Collision Warning System
+  authors: Huieun Kim, Youngwan Lee, Taekang Woo, Hakil Kim
+  venue: IEEE International Conference on Consumer Electronics-Berlin (ICCE-Berlin)
+  citation:
+    venue: 2016 IEEE 6th International Conference on Consumer Electronics - Berlin (ICCE-Berlin)
+    pages: 5--8
+    doi: 10.1109/ICCE-BERLIN.2016.7684703
+  topic: Visual perception
+  keywords:
+    - Vehicle Detection
+    - Lane Detection
+    - Collision Warning
+  paper: https://doi.org/10.1109/ICCE-BERLIN.2016.7684703
+
+- id: C2
+  year: 2016
+  bibkey: lee2016realtime
+  title: Real-time Lane Detection and Departure Warning System on Embedded Platform
+  authors: Youngwan Lee, Hakil Kim
+  venue: IEEE International Conference on Consumer Electronics-Berlin (ICCE-Berlin)
+  citation:
+    venue: 2016 IEEE 6th International Conference on Consumer Electronics - Berlin (ICCE-Berlin)
+    pages: 1--4
+    doi: 10.1109/ICCE-BERLIN.2016.7684702
+  topic: Visual perception
+  keywords:
+    - Lane Detection
+    - Embedded Systems
+    - Driver Assistance
+    - Efficient AI
+  paper: https://doi.org/10.1109/ICCE-BERLIN.2016.7684702
+
+- id: C1
+  year: 2016
+  bibkey: lee2016accelerating
+  title: 'Accelerating a Computer Vision Algorithm on a Mobile SoC using CPU-GPU Co-processing: A Case Study on Face Detection'
+  authors: Youngwan Lee, Cheolyong Jang, Hakil Kim
+  venue: IEEE/ACM International Conference on Mobile Software Engineering and Systems (MOBILESoft)
+  citation:
+    venue: Proceedings of the International Conference on Mobile Software Engineering and Systems
+    pages: 70--76
+    doi: 10.1145/2897073.2897081
+  topic: Efficient AI
+  keywords:
+    - Face Detection
+    - CPU-GPU Co-processing
+    - Mobile Computing
+    - Efficient AI
+  paper: https://doi.org/10.1145/2897073.2897081

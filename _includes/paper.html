@@ -1,0 +1,31 @@
+{% assign type = paper.id | slice: 0 %}
+<article id="{{ paper.id }}" data-topic="{{ paper.topic | escape }}" data-year="{{ paper.year }}">
+  <span class="number">{{ paper.id }}</span>
+  <div>
+    <h4><a href="{{ paper.paper | escape }}" target="_blank" rel="noopener">{{ paper.title | escape }}</a></h4>
+    {% assign author_name = site.author.name | escape | prepend: '<strong>' | append: '</strong>' %}
+    <p class="authors">{{ paper.authors | escape | replace: site.author.name, author_name | replace: '*', '<sup>*</sup>' | replace: '†', '<sup>†</sup>' }}</p>
+    <p class="venue">
+      {% include venue.html name=paper.venue %}
+      {% if paper.also %}
+        <br>{% include venue.html name=paper.also %}
+      {% endif %}
+      {% if paper.spotlight %} · Spotlight{% endif %}
+    </p>
+    <ul class="keywords" aria-label="Keywords">
+      {% for keyword in paper.keywords %}<li>{{ keyword | escape }}</li>{% endfor %}
+    </ul>
+    <div class="actions">
+      {% if paper.links.Project %}
+        <a href="{{ paper.links.Project | escape }}" target="_blank" rel="noopener">Project <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+      {% endif %}
+      <a href="{{ paper.paper | escape }}" target="_blank" rel="noopener">Paper <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+      {% for link in paper.links %}
+        {% if link[0] == 'Project' %}{% continue %}{% endif %}
+        <a href="{{ link[1] | escape }}" target="_blank" rel="noopener">{{ link[0] }} <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+      {% endfor %}
+      <button class="cite" aria-haspopup="dialog" hidden>Cite</button>
+    </div>
+    <template>{% if paper.bibtex %}{{ paper.bibtex | escape }}{% else %}{% include bibtex.html %}{% endif %}</template>
+  </div>
+</article>

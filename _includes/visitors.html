@@ -1,0 +1,29 @@
+{% assign visits = site.data.visitors %}
+{% assign globe = false %}
+{% if jekyll.environment == 'production' and visits.globe_key %}
+  {% assign globe = true %}
+{% endif %}
+{% if globe or visits.total or jekyll.environment != 'production' %}
+<section id="visitors" aria-labelledby="visitor-heading">
+  <div class="visitor-summary">
+    <h2 id="visitor-heading">Visitors</h2>
+    {% if globe %}
+      <p class="visitor-caption">Approximate visitor locations from MapMyVisitors.</p>
+      <a class="visitor-stats" hidden target="_blank" rel="noopener">View traffic and total pageviews <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+    {% elsif visits.total %}
+      <p class="visit-total"><strong>{{ visits.total }}</strong> total visits</p>
+      <ul class="country-list" aria-label="Visits by country">
+        {% for country in visits.countries %}
+          <li data-region="{{ country[0] | upcase | escape }}"><span>{{ country[0] | upcase | escape }}</span> <span>{{ country[1] | escape }}</span></li>
+        {% endfor %}
+      </ul>
+    {% else %}
+      <p class="visitor-empty">Visit counts and locations are unavailable in this preview.</p>
+    {% endif %}
+  </div>
+  {% if globe %}
+    <div class="visitor-globe" data-globe-key="{{ visits.globe_key | escape }}" hidden></div>
+  {% endif %}
+  {% include world-map.svg %}
+</section>
+{% endif %}

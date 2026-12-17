@@ -1,3 +1,28 @@
+# Youngwan Lee’s academic homepage
+
+The site builds with Jekyll and GitHub Pages. Install the dependencies with `bundle install`, then run `bundle exec jekyll serve` for a local preview or `bundle exec jekyll build` to generate `_site/`.
+
+## Updating the homepage
+
+- Edit the biography and research interests in [_pages/about.md](_pages/about.md). Set `last_modified_at` there to the date of the latest content change (YYYY-MM-DD). The portrait, profile links and CV path live in [_config.yml](_config.yml).
+- Add news to [_data/news.yml](_data/news.yml), newest first. A Markdown link such as `[MultihopSpatial](#C18)` jumps to the corresponding publication.
+- Add papers to [_data/publications.yml](_data/publications.yml), newest first. Use a unique BibTeX key and the next number for each type (C for conference, J for journal, W for workshop, P for preprint). Existing IDs are also link targets.
+- Separate author names with a comma and space. Append `*` for equal contribution or `†` for correspondence. The citation template removes these marks. The `topic`, `keywords` and `year` fields feed the search and filters. Optional resources such as Code, Project and Dataset go under `links`.
+- Edit awards and service in [_includes/service.html](_includes/service.html). Layout and interactions live in [assets/css/main.scss](assets/css/main.scss) and [assets/js/home.js](assets/js/home.js).
+
+The [publication audit](docs/publication-audit.md) lists the sources used to check each paper. When a publisher supplies a complete entry, use a literal `bibtex` block in place of `bibkey` and `citation` to preserve its exact format. The optional `citation` mapping holds the published metadata, including DOI, pages and any differences from the displayed authors, venue or year. Use `entry: misc` under `citation` for a workshop presentation that should use the BibTeX `@misc` format.
+
+## Visitor map
+
+The public homepage uses the [MapMyVisitors globe](https://mapmyvisitors.com/) for approximate visitor locations. Select the globe or its statistics link to see traffic totals. MapMyVisitors receives a request from each visitor's browser. The script loads only on the production homepage at `https://youngwanlee.github.io/` or `/index.html`. Local builds, offline copies and forks do not load the widget.
+
+The `globe_key` in [_data/visitors.yml](_data/visitors.yml) is the public `d` parameter of the generated globe embed. Keep credentials and individual visitor data out of the repository. To use the local [Natural Earth](https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/) map instead, clear the key and supply `total` and `countries` (two-letter ISO codes mapped to visit counts). With no key or manual data, production omits the section.
+
+DM Sans and Newsreader are served locally. Both licenses are in `assets/fonts/`.
+
+<details>
+<summary>Original AcadHomepage template documentation</summary>
+
 
 <h1 align="center">
 AcadHomepage
@@ -70,3 +95,5 @@ Some examples:
 - AcadHomepage incorporates Font Awesome, which is distributed under the terms of the SIL OFL 1.1 and MIT License.
 - AcadHomepage is influenced by the github repo [mmistakes/minimal-mistakes](https://github.com/mmistakes/minimal-mistakes), which is distributed under the MIT License.
 - AcadHomepage is influenced by the github repo [academicpages/academicpages.github.io](https://github.com/academicpages/academicpages.github.io), which is distributed under the MIT License.
+
+</details>

@@ -1,0 +1,29 @@
+{%- assign bib = paper.citation -%}
+{%- assign bib_url = bib.url | default: paper.paper -%}
+{%- if bib.doi -%}
+  {%- assign bib_url = 'https://doi.org/' | append: bib.doi -%}
+{%- endif -%}
+{%- if bib.entry == 'misc' or type == 'P' -%}
+  {%- assign entry = 'misc' -%}
+  {%- assign venue_field = 'howpublished' -%}
+{%- elsif type == 'J' -%}
+  {%- assign entry = 'article' -%}
+  {%- assign venue_field = 'journal' -%}
+{%- else -%}
+  {%- assign entry = 'inproceedings' -%}
+  {%- assign venue_field = 'booktitle' -%}
+{%- endif -%}
+@{{ entry }}{{ '{' }}{{ paper.bibkey }},
+  title = {{ '{{' }}{{ paper.title | replace: '–', '--' | escape }}}},
+  author = {{ '{' }}{{ bib.authors | default: paper.authors | remove: '*' | remove: '†' | replace: ', ', ' and ' | escape }}},
+  {{ venue_field }} = {{ '{' }}{{ bib.venue | default: paper.venue | escape }}},
+  year = {{ '{' }}{{ bib.year | default: paper.year }}},
+{% if entry == 'misc' and paper.paper contains 'arxiv.org/abs/' %}  archivePrefix = {arXiv},
+  eprint = {{ '{' }}{{ paper.paper | split: '/' | last }}},
+{% endif -%}
+{% assign fields = 'series,volume,number,pages,doi,note' | split: ',' -%}
+{% for field in fields -%}
+{% if bib[field] %}  {{ field }} = {{ '{' }}{{ bib[field] | escape }}},
+{% endif -%}
+{% endfor %}  url = {{ '{' }}{{ bib_url | escape }}}
+}

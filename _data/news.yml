@@ -1,0 +1,20 @@
+- date: Jun 2026
+  text: "[MultihopSpatial](#C18) was accepted at **ECCV 2026**."
+- date: Feb 2026
+  text: "[HoliSafe](#C17) was accepted at **CVPR Findings 2026**."
+- date: Feb 2025
+  text: "[VideoICL](#C16) was accepted at **CVPR 2025**."
+- date: Jan 2025
+  text: "[HiP-Attention](#C15) and [Cascading KV Cache](#C14) were accepted at **ICLR 2025**."
+- date: Sep 2024
+  text: "[KOALA](#C13) was accepted at **NeurIPS 2024**."
+- date: Aug 2024
+  text: "[DiT-Pruner](#W5) was accepted at the **ECCV 2024** Workshop on Green Foundation Models."
+- date: May 2024
+  text: "[EVEREST](#C12) was accepted at **ICML 2024**."
+- date: Dec 2023
+  text: "We released [KOALA](https://youngwanlee.github.io/KOALA/), a fast text-to-image synthesis model."
+- date: Feb 2023
+  text: "[RC-MAE](#C11) and [STTABT](#C10) were accepted at **ICLR 2023**."
+- date: Feb 2022
+  text: "[MPViT](#C9) was accepted at **CVPR 2022**."

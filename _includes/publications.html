@@ -1,0 +1,57 @@
+{% assign publications = site.data.publications %}
+{% assign years = publications | group_by: "year" %}
+{% assign topics = publications | map: "topic" | uniq | sort %}
+<section id="-publications" aria-labelledby="publications-title">
+  <div class="heading">
+    <h2 id="publications-title">Publications</h2>
+    <a href="{{ site.author.googlescholar | escape }}" target="_blank" rel="noopener">Google Scholar <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+  </div>
+  <form id="filters" role="search" hidden>
+    <label>
+      <svg class="icon" aria-hidden="true"><use href="#search"/></svg>
+      <input type="search" id="query" aria-label="Search publications" placeholder="Search titles, authors, venues, keywords…">
+    </label>
+    <select id="type" aria-label="Publication type">
+      <option value="">All types</option>
+      <option value="C">Conference</option>
+      <option value="J">Journal</option>
+      <option value="W">Workshop</option>
+      <option value="P">Preprint</option>
+    </select>
+    <select id="topic" aria-label="Research topic">
+      <option value="">All topics</option>
+      {% for topic in topics %}<option>{{ topic | escape }}</option>{% endfor %}
+    </select>
+    <select id="year" aria-label="Publication year">
+      <option value="">All years</option>
+      {% for group in years %}<option>{{ group.name }}</option>{% endfor %}
+    </select>
+  </form>
+  <div class="results">
+    <span role="status" id="count">{{ publications.size }} publications</span>
+    <button type="button" id="reset" hidden>Clear filters</button>
+    <span class="legend">* Equal contribution &nbsp; † Corresponding author</span>
+  </div>
+  {% for group in years %}
+    <div class="year-group">
+      <h3>{{ group.name }}</h3>
+      <div>
+        {% for paper in group.items %}
+          {% include paper.html %}
+        {% endfor %}
+      </div>
+    </div>
+  {% endfor %}
+  <dialog id="citation" aria-labelledby="cite-title" aria-describedby="cite-paper">
+    <div class="heading">
+      <h3 id="cite-title">BibTeX citation</h3>
+      <button id="dismiss" class="dialog-close" aria-label="Close citation" autofocus><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+    </div>
+    <p id="cite-paper"></p>
+    <pre tabindex="0"><code></code></pre>
+    <div class="dialog-footer">
+      <a id="source" target="_blank" rel="noopener">View paper <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+      <button id="copy-bib" class="copy-button"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span aria-live="polite">Copy citation</span></button>
+    </div>
+  </dialog>
+</section>

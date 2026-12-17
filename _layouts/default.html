@@ -1,33 +1,31 @@
 ---
-layout: compress
 ---
-
 <!doctype html>
-<html lang="en" class="no-js">
+<html lang="en">
   <head>
     {% include head.html %}
     {% include head/custom.html %}
   </head>
-
   <body>
-
-    {% include browser-upgrade.html %}
+    <a class="skip" href="#main">Skip to content</a>
+    {% include icons.html %}
     {% include masthead.html %}
-
-    <div id="main" role="main">
-      {% include sidebar.html %}
-    
-      <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
-        {% if page.title %}<meta itemprop="headline" content="{{ page.title | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
-        <div class="page__inner-wrap">
-          <section class="page__content" itemprop="text">
-            {{ content }}
-          </section>
-        </div>
-      </article>
-    </div>
-
+    <main id="main" class="wrap">
+      {% include author-profile.html %}
+      {% include news.html %}
+      {% include publications.html %}
+      {% include service.html %}
+      {% include visitors.html %}
+    </main>
+    <footer class="wrap">
+      <div class="footer-info">
+        <span>© {{ site.time | date: "%Y" }} {{ site.author.name }}</span>
+        {% if page.last_modified_at %}
+          <span>Last updated <time datetime="{{ page.last_modified_at | date: '%Y-%m-%d' }}">{{ page.last_modified_at | date: '%b %-d, %Y' }}</time></span>
+        {% endif %}
+      </div>
+      <a href="#about-me">Back to top <svg class="icon" aria-hidden="true"><use href="#up"/></svg></a>
+    </footer>
     {% include scripts.html %}
-
   </body>
 </html>

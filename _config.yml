@@ -7,7 +7,9 @@
 
 # Site Settings
 title                    : "Youngwan Lee"
-description              : "Senior researcher at ETRI & Ph.D student at KAIST"
+url                      : "https://youngwanlee.github.io"
+baseurl                  : ""
+description              : "Senior Researcher at ETRI and Ph.D. student at KAIST AI"
 repository               : "youngwanLee/youngwanlee.github.io"
 google_scholar_stats_use_cdn : false
 
@@ -22,13 +24,13 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 # Site Author
 author:
   name             : "Youngwan Lee"
-  avatar           : "https://www.dropbox.com/scl/fi/lrgvpdkkqy8dmcnvpg9td/2021_chungju.jpeg?rlkey=1tdedrkwkd0g4i6f29zoqbukz&dl=1"
-  bio              : "Visual Intelligence lab @ETRI"
+  avatar           : "/images/youngwan-lee.jpg"
+  bio              : "Visual Intelligence Lab"
   location         : "Daejeon, South Korea"
   employer         :
   pubmed           : 
-  googlescholar    : "https://scholar.google.com/citations?user=EqemKYsAAAAJ&hl"
-  email            : "yw.lee@etri.re.kr"
+  googlescholar    : "https://scholar.google.com/citations?user=EqemKYsAAAAJ&hl=en"
+  email            : "youngwan88@gmail.com"
   cv               : "/files/Youngwan_Lee_CV.pdf"
   researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
   uri              :
@@ -52,7 +54,7 @@ author:
   stackoverflow    : # http://stackoverflow.com/users/123456/username
   steam            :
   tumblr           :
-  twitter          : 
+  twitter          : youngwan_Lee
   vine             :
   weibo            :
   xing             :
@@ -66,6 +68,8 @@ include:
   - _pages
   - files
 exclude:
+  - CLAUDE.md
+  - run_server.sh
   - docs
   - google_scholar_crawler
   - cv

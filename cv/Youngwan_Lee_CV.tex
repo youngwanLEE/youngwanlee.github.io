@@ -165,12 +165,12 @@
 \textit{I build multimodal foundation models that see, reason, and act reliably in the real world---and learn to improve themselves.} Building on my earlier work in efficient visual perception, I now focus on vision-language models and agents: making them safe and reliable, measuring where they fail, and training them to improve from their own feedback.
 \begin{itemize}[leftmargin=*, labelsep=1mm, itemsep=0mm, topsep=1mm]
 \item \textbf{Self-improving multimodal models.} Label-free reinforcement learning in which a vision-language model generates, solves, and verifies its own problems [\pr{W.6}].
-\item \textbf{Safe and reliable multimodal agents.} Holistic safety benchmarking and modeling for VLMs [\pr{C.17}], robustness of GUI agents to on-screen popup dialogs [\pr{W.7}],
+\item \textbf{Safe and reliable multimodal agents.} Holistic safety benchmarking and modeling for VLMs [\pr{C.17}], detecting harmful intent in image--text pairs [\pr{W.8}], robustness of GUI agents to on-screen popup dialogs [\pr{W.7}],
   compositional spatial reasoning [\pr{C.18}], and out-of-distribution video understanding [\pr{C.16}].
 \item \textbf{Data and evaluation.} Benchmarks and training data that expose where multimodal models and agents fail [\pr{C.17}, \pr{C.18}, \pr{W.7}, \pr{A.1}].
 \item \textbf{Efficient AI.} Memory-efficient text-to-image diffusion models [\pr{C.13}, \pr{W.5}], model compression [\pr{W.4}],
   and efficient attention and long-context serving for Transformers [\pr{C.10}, \pr{C.15}, \pr{C.14}].
-\item \textbf{Visual perception.} Efficient backbones [\pr{W.1}, \pr{J.1}, \pr{C.9}], real-time instance segmentation [\pr{C.6}],
+\item \textbf{Visual perception and representation.} Efficient backbones [\pr{W.1}, \pr{J.1}, \pr{C.9}], real-time instance segmentation [\pr{C.6}],
   and self-supervised representation learning [\pr{C.11}, \pr{C.12}].
 \end{itemize}
 }
@@ -259,11 +259,11 @@
 
 \pubitem{W.7} Chan Hur*, Youngjae Lee*, Hyeyoung Park, Hyung Wook Noh, \me$^\dagger$.
 \paper{https://openreview.net/forum?id=JxdrzkZn7V}{PopupBench: Diagnosing Popup Blindness in Vision--Language GUI Agents}.
-In \textit{NeurIPS Workshop on Interpreting Agent Behavior (IAB)}, 2026.
+In \textit{Advances in Neural Information Processing Systems (\textbf{NeurIPS}) Workshop on Interpreting Agent Behavior (IAB)}, 2026.
 
 \pubitem{W.6} \me, Yong-Ju Lee, Sung Ju Hwang.
 \paper{https://arxiv.org/abs/2610.04469}{Trinity: Self-Evolving Vision-Language Models with a Self-Verifier}.
-In \textit{NeurIPS Workshop on Agentic AI for Biological Discovery (AgenticLS)}, 2026.
+In \textit{Advances in Neural Information Processing Systems (\textbf{NeurIPS}) Workshop on Agentic AI for Biological Discovery (AgenticLS)}, 2026.
 \links{\href{https://openreview.net/forum?id=bYAf281dZF}{OpenReview} / \href{https://huggingface.co/etri-vilab/Trinity-Qwen3-VL-8B-OmniScience}{Model}}
 
 \pubitem{A.1} Kangsan Kim, Yanlai Yang, Suji Kim, Woongyeong Yeo, \me, Mengye Ren, Sung Ju Hwang.
@@ -271,14 +271,14 @@ In \textit{NeurIPS Workshop on Agentic AI for Biological Discovery (AgenticLS)},
 \textit{arXiv preprint}, 2026.
 \links{\href{https://ma-egoqa.github.io/}{Project} / \href{https://huggingface.co/datasets/KangsanKim71/MA-EgoQA}{Dataset} / \href{https://github.com/KangsanKim07/MA-EgoQA}{Code}}
 
-\pubitem{C.18} \me*, Sujin Jang*, Yoorhim Cho, Seunghwan Lee, Yong-Ju Lee, Sung Ju Hwang.
+\pubitem{C.18} \me*, Soojin Jang*, Yoorhim Cho, Seunghwan Lee, Yong-Ju Lee, Sung Ju Hwang.
 \paper{https://arxiv.org/abs/2603.18892}{MultihopSpatial: Multi-hop Compositional Spatial Reasoning Benchmark for Vision-Language Model}.
-In \textit{European Conference on Computer Vision (ECCV)}, 2026.
+In \textit{European Conference on Computer Vision (\textbf{ECCV})}, 2026.
 \links{\href{https://youngwanlee.github.io/multihopspatial/}{Project} / \href{https://huggingface.co/datasets/etri-vilab/MultihopSpatial}{Dataset} / \href{https://github.com/youngwanLEE/multihopspatial}{Code}}
 
-\pubitem{C.17} \me, Kangsan Kim, Kwanyong Park, Ilchae Jung, Sujin Jang, Seanie Lee, Yong-Ju Lee, Sung Ju Hwang.
+\pubitem{C.17} \me, Kangsan Kim, Kwanyong Park, Ilchae Jung, Soojin Jang, Seanie Lee, Yong-Ju Lee, Sung Ju Hwang.
 \paper{https://www.arxiv.org/pdf/2506.04704}{HoliSafe: Holistic Safety Benchmarking and Modeling for Vision-Language Model}.
-In \textit{IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Findings}, 2026.
+In \textit{IEEE/CVF Conference on Computer Vision and Pattern Recognition (\textbf{CVPR}) Findings}, 2026.
 \links{\href{https://youngwanlee.github.io/holisafe/}{Project} / \href{https://huggingface.co/datasets/etri-vilab/holisafe-bench}{Dataset} / \href{https://github.com/youngwanLEE/holisafe}{Code}}
 
 \end{publist}
@@ -286,17 +286,22 @@ In \textit{IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
 \pubyear{2025}
 \begin{publist}
 
-\pubitem{C.16} Kangsan Kim, Geon Park, \me, Woongyeong Yeo, Sung Ju Hwang.
+\pubitem{W.8} Youngjin Na*, Sangheon Jeong*, \me*, Jian Lee, Dawoon Jeong, Youngman Kim.
+\paper{https://arxiv.org/abs/2507.16856}{SIA: Enhancing Safety via Intent Awareness for Vision-Language Models}.
+\textit{International Conference on Computer Vision (\textbf{ICCV}) Workshop on Safe and Trustworthy Multimodal AI Systems (SaFeMM-AI)}, 2025.
+\links{\href{https://safemmai.github.io/}{Workshop}}
+
+\pubitem{C.16} Kangsan Kim*, Geon Park*, \me, Woongyeong Yeo, Sung Ju Hwang.
 \paper{https://arxiv.org/abs/2412.02186}{VideoICL: Confidence-based Iterative In-context Learning for Out-of-Distribution Video Understanding}.
-In \textit{IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)}, 2025.
+In \textit{IEEE/CVF Conference on Computer Vision and Pattern Recognition (\textbf{CVPR})}, 2025.
 
 \pubitem{C.15} Heejun Lee*, Geon Park*, \me*, Jaduk Suh*, Jina Kim, Wonyong Jeong, Bumsik Kim, Hyemin Lee, Myeongjae Jeon, Sung Ju Hwang.
 \paper{https://openreview.net/forum?id=PTcMzQgKmn}{A Training-Free Sub-quadratic Cost Transformer Model Serving Framework with Hierarchically Pruned Attention}.
-In \textit{International Conference on Learning Representations (ICLR)}, 2025.
+In \textit{International Conference on Learning Representations (\textbf{ICLR})}, 2025.
 
 \pubitem{C.14} Jeffrey Willette, Heejun Lee, \me, Myeongjae Jeon, Sung Ju Hwang.
 \paper{https://openreview.net/forum?id=dSneEp59yX}{Training Free Exponential Context Extension via Cascading KV Cache}.
-In \textit{International Conference on Learning Representations (ICLR)}, 2025.
+In \textit{International Conference on Learning Representations (\textbf{ICLR})}, 2025.
 
 \end{publist}
 
@@ -305,19 +310,21 @@ In \textit{International Conference on Learning Representations (ICLR)}, 2025.
 
 \pubitem{C.13} \me, Kwanyong Park, Yoorhim Cho, Yong-Ju Lee, Sung Ju Hwang.
 \paper{https://arxiv.org/abs/2312.04005}{KOALA: Empirical Lessons Toward Memory-Efficient and Fast Diffusion Models for Text-to-Image Synthesis}.
-In \textit{Advances in Neural Information Processing Systems (NeurIPS)}, 2024.
+In \textit{Advances in Neural Information Processing Systems (\textbf{NeurIPS})}, 2024.\newline
+\textit{IEEE/CVF Conference on Computer Vision and Pattern Recognition (\textbf{CVPR}) Workshop on Generative Models for Computer Vision}, 2024.
 
 \pubitem{W.5} \me, Yong-Ju Lee, Sung Ju Hwang.
 \paper{https://green-fomo.github.io/ECCV2024/static/papers/14.pdf}{DiT-Pruner: Pruning Diffusion Transformer Models for Text-to-Image Synthesis Using Human Preference Scores}.
-In \textit{ECCV Workshop on Green Foundation Models}, 2024.
+In \textit{European Conference on Computer Vision (\textbf{ECCV}) Workshop on Green Foundation Models}, 2024.
 
-\pubitem{W.4} Injoon Hwang*, Haewon Park*, \me*, Jooyoung Yang, SunJae Maeng.
+\pubitem{W.4} Injoon Hwang*, HaeWon Park*, \me*, Jooyoung Yang, SunJae Maeng.
 \paper{https://arxiv.org/abs/2406.09117}{PC-LoRA: Low-Rank Adaptation for Progressive Model Compression with Knowledge Distillation}.
-In \textit{CVPR Workshop on Transformers for Vision (T4V)}, 2024. \textbf{(Spotlight)}
+In \textit{IEEE/CVF Conference on Computer Vision and Pattern Recognition (\textbf{CVPR}) Workshop on Transformers for Vision (T4V)}, 2024 (Spotlight).
 
 \pubitem{C.12} Sunil Hwang*, Jaehong Yoon*, \me*, Sung Ju Hwang.
 \paper{https://arxiv.org/abs/2211.10636}{EVEREST: Efficient Masked Video Autoencoder by Removing Redundant Spatiotemporal Tokens}.
-In \textit{International Conference on Machine Learning (ICML)}, 2024.
+In \textit{International Conference on Machine Learning (\textbf{ICML})}, 2024.\newline
+\textit{IEEE/CVF Conference on Computer Vision and Pattern Recognition (\textbf{CVPR}) Workshop on Transformers for Vision (T4V)}, 2024 (Spotlight).
 
 \pubitem{J.2} Sungjun Ahn, Hyun-Jeong Yim, \me, Sung-Ik Park.
 \paper{https://ieeexplore.ieee.org/abstract/document/10506327}{Dynamic and Super-Personalized Media Ecosystem Driven by Generative AI: Unpredictable Plays Never Repeating the Same}.
@@ -328,30 +335,30 @@ In \textit{International Conference on Machine Learning (ICML)}, 2024.
 \pubyear{2023}
 \begin{publist}
 
-\pubitem{W.3} \me, Jeffrey Ryan Willette, Jonghee Kim, Sung Ju Hwang.
-\paper{https://arxiv.org/abs/2405.18042}{Visualizing the Loss Landscape of Self-supervised Vision Transformer}.
-In \textit{NeurIPS Workshop on Self-Supervised Learning - Theory and Practice}, 2023.
+\pubitem{W.3} \me, Jeffrey Willette, Jonghee Kim, Sung Ju Hwang.
+\paper{https://arxiv.org/abs/2405.18042}{Visualizing the loss landscape of Self-supervised Vision Transformer}.
+In \textit{Advances in Neural Information Processing Systems (\textbf{NeurIPS}) Workshop on Self-Supervised Learning - Theory and Practice}, 2023.
 
-\pubitem{C.11} \me*, Jeffrey Ryan Willette*, Jonghee Kim, Juho Lee, Sung Ju Hwang.
+\pubitem{C.11} \me*, Jeffrey Willette*, Jonghee Kim, Juho Lee, Sung Ju Hwang.
 \paper{https://openreview.net/forum?id=7sn6Vxp92xV}{Exploring the Role of Mean Teachers in Self-supervised Masked Auto-Encoders}.
-In \textit{International Conference on Learning Representations (ICLR)}, 2023.
+In \textit{International Conference on Learning Representations (\textbf{ICLR})}, 2023.
 
 \pubitem{C.10} Heejun Lee, Minki Kang, \me, Sung Ju Hwang.
 \paper{https://openreview.net/forum?id=VV0hSE8AxCw}{Sparse Token Transformer with Attention Back Tracking}.
-In \textit{International Conference on Learning Representations (ICLR)}, 2023.
+In \textit{International Conference on Learning Representations (\textbf{ICLR})}, 2023.
 
 \end{publist}
 
 \pubyear{2022}
 \begin{publist}
 
-\pubitem{C.9} \me, Jonghee Kim, Jeffrey Ryan Willette, Sung Ju Hwang.
+\pubitem{C.9} \me, Jonghee Kim, Jeffrey Willette, Sung Ju Hwang.
 \paper{https://arxiv.org/abs/2112.11010}{MPViT: Multi-Path Vision Transformer for Dense Prediction}.
-In \textit{IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)}, 2022.
+In \textit{IEEE/CVF Conference on Computer Vision and Pattern Recognition (\textbf{CVPR})}, 2022.
 
-\pubitem{W.2} \me, Joong-Won Hwang, Hyung-Il Kim, Kimin Yun, YongJin Kwon, Yuseok Bae, Sung Ju Hwang.
+\pubitem{W.2} \me, Joong-Won Hwang, Hyung-Il Kim, Kimin Yun, Yongjin Kwon, Yuseok Bae, Sung Ju Hwang.
 \paper{https://arxiv.org/abs/2006.15607}{Localization Uncertainty Estimation for Anchor-Free Object Detection}.
-In \textit{ECCV Workshop on Uncertainty Quantification for Computer Vision}, 2022.
+In \textit{European Conference on Computer Vision (\textbf{ECCV}) Workshop on Uncertainty Quantification for Computer Vision}, 2022.
 
 \end{publist}
 
@@ -362,44 +369,44 @@ In \textit{ECCV Workshop on Uncertainty Quantification for Computer Vision}, 202
 \paper{https://arxiv.org/abs/2012.00317}{Diverse Temporal Aggregation and Depthwise Spatiotemporal Factorization for Efficient Video Classification}.
 \textit{IEEE Access}, 2021.
 
-\pubitem{C.8} Joong-Won Hwang, \me, Seongchan Oh, Yuseok Bae.
-\paper{https://ieeexplore.ieee.org/abstract/document/9506548}{Adversarial Training with Stochastic Weight Average}.
-In \textit{IEEE International Conference on Image Processing (ICIP)}, 2021.
+\pubitem{C.8} Joong-won Hwang, \me, Sungchan Oh, Yuseok Bae.
+\paper{https://ieeexplore.ieee.org/abstract/document/9506548}{Adversarial Training With Stochastic Weight Average}.
+In \textit{IEEE International Conference on Image Processing (\textbf{ICIP})}, 2021.
 
 \end{publist}
 
 \pubyear{2020}
 \begin{publist}
 
-\pubitem{C.7} Kangmin Bae, Kimin Yun, Hyung-Il Kim, \me, Jongyoul Park.
-\paper{https://www.bmvc2020-conference.com/assets/papers/0279.pdf}{Anti-Litter Surveillance based on Person Understanding via Multi-Task Learning}.
-In \textit{British Machine Vision Conference (BMVC)}, 2020.
+\pubitem{C.7} Kangmin Bae*, Kimin Yun*, Hyung-Il Kim, \me, Jongyoul Park.
+\paper{https://www.bmva-archive.org.uk/bmvc/2020/assets/papers/0279.pdf}{Anti-Litter Surveillance based on Person Understanding via Multi-Task Learning}.
+In \textit{British Machine Vision Conference (\textbf{BMVC})}, 2020.
 
-\pubitem{C.6} \me, Jongyoul Park.
+\pubitem{C.6} \me, Jongyoul Park$^\dagger$.
 \paper{https://arxiv.org/abs/1911.06667}{CenterMask: Real-Time Anchor-Free Instance Segmentation}.
-In \textit{IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)}, 2020.
+In \textit{IEEE/CVF Conference on Computer Vision and Pattern Recognition (\textbf{CVPR})}, 2020.
 
 \end{publist}
 
 \pubyear{2019}
 \begin{publist}
 
-\pubitem{W.1} \me*, Joong-Won Hwang*, Sangrok Lee, Yuseok Bae, Jongyoul Park.
+\pubitem{W.1} \me*, Joong-won Hwang*, Sangrok Lee, Yuseok Bae, Jongyoul Park.
 \paper{https://arxiv.org/abs/1904.09730}{An Energy and GPU-Computation Efficient Backbone Network for Real-Time Object Detection}.
-In \textit{CVPR Workshop on Compact and Efficient Feature Representation and Learning in Computer Vision}, 2019.
+In \textit{IEEE/CVF Conference on Computer Vision and Pattern Recognition (\textbf{CVPR}) Workshop on Compact and Efficient Feature Representation and Learning in Computer Vision}, 2019.
 
 \end{publist}
 
 \pubyear{2017}
 \begin{publist}
 
-\pubitem{C.5} Huieun Kim, \me, Hakil Kim, Xuenan Cui.
-\paper{https://doi.org/10.1109/IVS.2017.7995707}{Domain-specific Data Augmentation for On-road Object Detection based on a Deep Neural Network}.
-In \textit{IEEE Intelligent Vehicles Symposium (IV)}, 2017.
+\pubitem{C.5} Hui Eun Kim, \me, Hakil Kim, Xuenan Cui.
+\paper{https://doi.org/10.1109/IVS.2017.7995705}{Domain-specific Data Augmentation for On-road Object Detection based on a Deep Neural Network}.
+In \textit{IEEE Intelligent Vehicles Symposium (\textbf{IV})}, 2017.
 
 \pubitem{C.4} \me, Huieun Kim, Eunsoo Park, Xuenan Cui, Hakil Kim.
-\paper{https://doi.org/10.1109/IVS.2017.7995806}{Wide-Residual-Inception Networks for Real-time Object Detection}.
-In \textit{IEEE Intelligent Vehicles Symposium (IV)}, 2017.
+\paper{https://doi.org/10.1109/IVS.2017.7995808}{Wide-Residual-Inception Networks for Real-time Object Detection}.
+In \textit{IEEE Intelligent Vehicles Symposium (\textbf{IV})}, 2017.
 
 \end{publist}
 
@@ -407,16 +414,16 @@ In \textit{IEEE Intelligent Vehicles Symposium (IV)}, 2017.
 \begin{publist}
 
 \pubitem{C.3} Huieun Kim, \me, Taekang Woo, Hakil Kim.
-\paper{https://doi.org/10.1109/ICCE-Berlin.2016.7684706}{Integration of Vehicle and Lane Detection for Forward Collision Warning System}.
-In \textit{IEEE International Conference on Consumer Electronics-Berlin (ICCE-Berlin)}, 2016.
+\paper{https://doi.org/10.1109/ICCE-BERLIN.2016.7684703}{Integration of Vehicle and Lane Detection for Forward Collision Warning System}.
+In \textit{IEEE International Conference on Consumer Electronics-Berlin (\textbf{ICCE-Berlin})}, 2016.
 
 \pubitem{C.2} \me, Hakil Kim.
-\paper{https://doi.org/10.1109/ICCE-Berlin.2016.7684699}{Real-time Lane Detection and Departure Warning System on Embedded Platform}.
-In \textit{IEEE International Conference on Consumer Electronics-Berlin (ICCE-Berlin)}, 2016.
+\paper{https://doi.org/10.1109/ICCE-BERLIN.2016.7684702}{Real-time Lane Detection and Departure Warning System on Embedded Platform}.
+In \textit{IEEE International Conference on Consumer Electronics-Berlin (\textbf{ICCE-Berlin})}, 2016.
 
 \pubitem{C.1} \me, Cheolyong Jang, Hakil Kim.
-\paper{https://doi.org/10.1145/2897073.2897106}{Accelerating a Computer Vision Algorithm on a Mobile SoC using CPU-GPU Co-processing: A Case Study on Face Detection}.
-In \textit{IEEE/ACM International Conference on Mobile Software Engineering and Systems (MOBILESoft)}, 2016.
+\paper{https://doi.org/10.1145/2897073.2897081}{Accelerating a Computer Vision Algorithm on a Mobile SoC using CPU-GPU Co-processing: A Case Study on Face Detection}.
+In \textit{IEEE/ACM International Conference on Mobile Software Engineering and Systems (\textbf{MOBILESoft})}, 2016.
 
 \end{publist}
 }
@@ -470,5 +477,8 @@ In \textit{IEEE/ACM International Conference on Mobile Software Engineering and 
 \item Association for the Advancement of Artificial Intelligence (AAAI)
 \end{itemize}
 }
+
+\par\vfill
+{\raggedleft\footnotesize\color{black!60}Last updated Dec 17, 2026\par}
 
 \end{document}

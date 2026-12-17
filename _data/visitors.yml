@@ -1,0 +1,7 @@
+# Public MapMyVisitors embed key for https://youngwanlee.github.io/
+globe_key: "BvOKO3rSWzdHPICvvf-E3UWz8NdCEvj9R_KIP2pldME"
+
+# Public aggregates only. The total can include visits without a known country.
+# Leave it blank until counts are available. Only a measured zero should be 0.
+total:
+countries: {}  # ISO 3166-1 alpha-2 country code to cumulative visit count
