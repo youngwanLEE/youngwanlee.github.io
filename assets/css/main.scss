@@ -29,10 +29,12 @@
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
 html {
-  // Keep the original type scale through laptop widths, then grow with the page.
-  font-size: clamp(100%, calc(0.2rem + 0.8625vw), 158%);
   --header-height: 4.625rem;
   scroll-padding-top: var(--header-height);
+}
+@media (min-width: 1121px) {
+  // Scale desktop type, spacing and portrait with the content width.
+  html { font-size: clamp(95%, calc(0.19rem + 0.82vw), 150%); }
 }
 body {
   background: #fff;
@@ -69,7 +71,7 @@ button { padding: 0; background: none; border: 0; }
 }
 .wrap {
   width: calc(100% - 96px);
-  max-width: clamp(1110px, 75%, 1920px);
+  max-width: clamp(1055px, 71.25%, 1824px);
   margin-inline: auto;
 }
 .skip { position: fixed; top: -100px; left: 20px; background: white; padding: 8px; z-index: 3; }
