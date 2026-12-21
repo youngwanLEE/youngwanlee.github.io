@@ -170,13 +170,13 @@
 \section{\textbf{Research Statements}}
 \vspace{1mm}
 \small{
-\textit{I build multimodal foundation models that see, reason, and act reliably in the real world---and learn to improve themselves.}
-Building on my earlier work in efficient visual perception, I study how vision-language models (VLMs) and agents use visual evidence, recognize harmful intent, and learn from their own feedback.
+\textit{Building multimodal foundation models that see, reason, and act reliably in the real world and learn from their own feedback.}
+Research spans efficient visual perception, multimodal safety, spatial reasoning, and reinforcement learning for vision-language models (VLMs) and agents.
 \begin{itemize}[leftmargin=*, labelsep=1mm, itemsep=0mm, topsep=1mm]
-\item \textbf{Multimodal safety.} I study how to reduce unsafe responses without increasing refusals on benign requests (HoliSafe~[\pr{C.17}]) and how to detect harmful intent that emerges from the interaction of image and text (SIA~[\pr{W.8}]).
-\item \textbf{Spatial reasoning and visual grounding.} A model can answer a spatial question correctly and still point to the wrong object. In MultihopSpatial~[\pr{C.18}], I use both the answer and the predicted location to evaluate and train VLMs.
-\item \textbf{Self-improving multimodal models.} Trinity~[\pr{W.6}] uses reinforcement learning to train a single VLM to generate questions from unlabeled images, solve them, and verify its answers against the image.
-\item \textbf{Agent and video evaluation.} I study how GUI agents handle popups as tasks change (PopupBench~[\pr{W.7}]) and how VLMs reason across viewpoints (MA-EgoQA~[\pr{A.1}]) and adapt to unfamiliar videos (VideoICL~[\pr{C.16}]).
+\item \textbf{Multimodal safety.} HoliSafe~[\pr{C.17}] pairs a safety training set with a benchmark for unsafe responses and over-refusal across five image--text scenarios. Its Visual Guard Module (VGM) lets a single VLM classify image safety while generating a chat response. SIA~[\pr{W.8}] detects harmful intent in seemingly benign image--text pairs.
+\item \textbf{Spatial reasoning and visual grounding.} MultihopSpatial~[\pr{C.18}] tests whether VLMs can answer multi-step spatial questions and locate the target object. The benchmark and training set are publicly available. GRPO training with separate rewards for correct answers and accurate bounding boxes improved both reasoning and grounding.
+\item \textbf{Self-improving multimodal agents.} Trinity~[\pr{W.6}] improves visual reasoning through unsupervised reinforcement learning (RL) on unlabeled images. A single VLM serves as Questioner, Solver, and Verifier. The Questioner and Solver train jointly with role-specific rewards and feedback from the Verifier.
+\item \textbf{Agent and video evaluation.} PopupBench~[\pr{W.7}] tests how GUI agents handle popups as tasks change. MA-EgoQA~[\pr{A.1}] evaluates reasoning across viewpoints, and VideoICL~[\pr{C.16}] adapts models to unfamiliar videos.
 \item \textbf{Efficient AI.} Memory-efficient text-to-image diffusion models [\pr{C.13}, \pr{W.5}], model compression [\pr{W.4}],
   and efficient attention and long-context serving for Transformers [\pr{C.10}, \pr{C.15}, \pr{C.14}].
 \item \textbf{Visual perception and representation.} Efficient backbones [\pr{W.1}, \pr{J.1}, \pr{C.9}], real-time instance segmentation [\pr{C.6}],
