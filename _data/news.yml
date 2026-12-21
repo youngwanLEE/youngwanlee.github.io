@@ -1,3 +1,7 @@
+- date: Dec 2026
+  text: "[PopupBench](#W7) appeared at the **NeurIPS 2026** Workshop on Interpreting Agent Behavior. [Dataset](https://huggingface.co/datasets/Chanhur/Popupbench)"
+- date: Dec 2026
+  text: "[Trinity](#W6) appeared at the **NeurIPS 2026** Workshop on Agentic AI for Biological Discovery. [Model weights](https://huggingface.co/etri-vilab/Trinity-Qwen3-VL-8B-OmniScience)"
 - date: Jun 2026
   text: "[MultihopSpatial](#C18) was accepted at **ECCV 2026**."
 - date: Feb 2026

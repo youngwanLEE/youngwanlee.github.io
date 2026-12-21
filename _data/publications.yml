@@ -16,6 +16,8 @@
     - Popup Blindness
     - Vision-Language Models
   paper: https://openreview.net/forum?id=JxdrzkZn7V
+  links:
+    Dataset: https://huggingface.co/datasets/Chanhur/Popupbench
 
 - id: W6
   year: 2026

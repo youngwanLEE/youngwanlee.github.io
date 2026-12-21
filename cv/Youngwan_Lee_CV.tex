@@ -2,7 +2,7 @@
 % Academic CV - Youngwan Lee
 % Based on template by Dubasi Pavan Kumar
 %
-% Build: cd cv && latexmk -pdf Youngwan_Lee_CV.tex && cp Youngwan_Lee_CV.pdf ../files/
+% From the repository root, run: make -C cv
 %
 
 \documentclass[a4paper,11pt]{article}
@@ -27,6 +27,14 @@
 \usepackage{fontawesome5}
 \pdfmapfile{+fontawesome5.map} % ensure FA5 Type1 fonts are found even if updmap was not run
 \usepackage{CJKutf8}
+\input{glyphtounicode}
+\pdfgentounicode=1
+% The link text already identifies each decorative Font Awesome icon.
+\pdfglyphtounicode{home}{0020}
+\pdfglyphtounicode{graduation-cap}{0020}
+\pdfglyphtounicode{linkedin}{0020}
+\pdfglyphtounicode{github}{0020}
+\pdfglyphtounicode{id-badge}{0020}
 
 % Color definitions
 \definecolor{darkblue}{RGB}{0,0,139}
@@ -159,15 +167,16 @@
 \end{center}
 \vspace{-4mm}
 
-\section{\textbf{Research Statement}}
+\section{\textbf{Research Statements}}
 \vspace{1mm}
 \small{
-\textit{I build multimodal foundation models that see, reason, and act reliably in the real world---and learn to improve themselves.} Building on my earlier work in efficient visual perception, I now focus on vision-language models and agents: making them safe and reliable, measuring where they fail, and training them to improve from their own feedback.
+\textit{I build multimodal foundation models that see, reason, and act reliably in the real world---and learn to improve themselves.}
+Building on my earlier work in efficient visual perception, I study how vision-language models (VLMs) and agents use visual evidence, recognize harmful intent, and learn from their own feedback.
 \begin{itemize}[leftmargin=*, labelsep=1mm, itemsep=0mm, topsep=1mm]
-\item \textbf{Self-improving multimodal models.} Label-free reinforcement learning in which a vision-language model generates, solves, and verifies its own problems [\pr{W.6}].
-\item \textbf{Safe and reliable multimodal agents.} Holistic safety benchmarking and modeling for VLMs [\pr{C.17}], detecting harmful intent in image--text pairs [\pr{W.8}], robustness of GUI agents to on-screen popup dialogs [\pr{W.7}],
-  compositional spatial reasoning [\pr{C.18}], and out-of-distribution video understanding [\pr{C.16}].
-\item \textbf{Data and evaluation.} Benchmarks and training data that expose where multimodal models and agents fail [\pr{C.17}, \pr{C.18}, \pr{W.7}, \pr{A.1}].
+\item \textbf{Multimodal safety.} I study how to reduce unsafe responses without increasing refusals on benign requests (HoliSafe~[\pr{C.17}]) and how to detect harmful intent that emerges from the interaction of image and text (SIA~[\pr{W.8}]).
+\item \textbf{Spatial reasoning and visual grounding.} A model can answer a spatial question correctly and still point to the wrong object. In MultihopSpatial~[\pr{C.18}], I use both the answer and the predicted location to evaluate and train VLMs.
+\item \textbf{Self-improving multimodal models.} Trinity~[\pr{W.6}] uses reinforcement learning to train a single VLM to generate questions from unlabeled images, solve them, and verify its answers against the image.
+\item \textbf{Agent and video evaluation.} I study how GUI agents handle popups as tasks change (PopupBench~[\pr{W.7}]) and how VLMs reason across viewpoints (MA-EgoQA~[\pr{A.1}]) and adapt to unfamiliar videos (VideoICL~[\pr{C.16}]).
 \item \textbf{Efficient AI.} Memory-efficient text-to-image diffusion models [\pr{C.13}, \pr{W.5}], model compression [\pr{W.4}],
   and efficient attention and long-context serving for Transformers [\pr{C.10}, \pr{C.15}, \pr{C.14}].
 \item \textbf{Visual perception and representation.} Efficient backbones [\pr{W.1}, \pr{J.1}, \pr{C.9}], real-time instance segmentation [\pr{C.6}],
@@ -209,13 +218,12 @@
 {Electronics and Telecommunications Research Institute (ETRI)}{Daejeon, South Korea}
 {Senior Researcher, Visual Intelligence Lab}{2017 - Present}
 \resumeItemListStart
-  \item \textbf{Self-improving VLMs:} Developed Trinity, a label-free self-evolving RL framework in which a single VLM acts as questioner, solver, and self-verifier [\pr{W.6}].
-  \item \textbf{VLM safety:} Led HoliSafe, a holistic safety benchmark for vision-language models, and released safety-tuned VLMs [\pr{C.17}].
-  \item \textbf{Reasoning and agent benchmarks:} Led MultihopSpatial, a multi-hop spatial reasoning benchmark with training data for VLMs [\pr{C.18}];
-    directed PopupBench, a benchmark of GUI-agent robustness to popup dialogs, as corresponding author [\pr{W.7}].
-  \item \textbf{Efficient generative and foundation models:} Led KOALA, memory-efficient text-to-image diffusion models [\pr{C.13}];
-    co-developed training-free efficient attention for long-context LLM serving with KAIST [\pr{C.15}, \pr{C.14}].
-  \item \textbf{Visual recognition:} Designed efficient backbones and real-time detection/segmentation architectures (VoVNet, CenterMask, MPViT) [\pr{W.1}, \pr{C.6}, \pr{C.9}].
+  \item \textbf{VLM safety.} Led HoliSafe~[\pr{C.17}]. We jointly trained a visual safety classifier with 7B and 13B LLaVA models, measured attack success on harmful requests and refusals on benign ones, and released safety-tuned VLMs.
+  \item \textbf{Training data and reward design.} Led development of MultihopSpatial and its training set~[\pr{C.18}]. We designed GRPO rewards for correct answers and accurate localization, improving scores on five out-of-domain benchmarks.
+  \item \textbf{Reinforcement learning.} Developed Trinity~[\pr{W.6}], a label-free training method. Its verifier rechecks the image when the majority answer conflicts with the model's own reference answer.
+  \item \textbf{GUI agent evaluation.} Directed PopupBench~[\pr{W.7}] as corresponding author. We evaluated 12 models on desktop and web tasks by varying the user's instructions while keeping the screen fixed.
+  \item \textbf{Efficient models.} Led KOALA for memory-efficient text-to-image generation~[\pr{C.13}] and co-developed efficient attention for long-context LLM serving with KAIST [\pr{C.15}, \pr{C.14}].
+  \item \textbf{Visual recognition.} Designed VoVNet, CenterMask, and MPViT for detection and segmentation [\pr{W.1}, \pr{C.6}, \pr{C.9}].
 \resumeItemListEnd
 
 \resumeSubHeadingListEnd
@@ -225,10 +233,10 @@
 \vspace{1mm}
 \small{
 \begin{itemize}[leftmargin=*, labelsep=1mm, itemsep=0mm, topsep=0mm]
-\item \href{https://huggingface.co/datasets/etri-vilab/holisafe-bench}{\textbf{HoliSafe-Bench}}: holistic safety benchmark for vision-language models over safe and unsafe image--text inputs [\pr{C.17}].
-\item \href{https://huggingface.co/datasets/etri-vilab/MultihopSpatial}{\textbf{MultihopSpatial}}: multi-hop compositional spatial reasoning benchmark for vision-language models [\pr{C.18}].
-\item \href{https://openreview.net/forum?id=JxdrzkZn7V}{\textbf{PopupBench}}: benchmark of GUI-agent robustness to task-related and unrelated popup dialogs on desktop and web screens [\pr{W.7}].
-\item \href{https://huggingface.co/datasets/KangsanKim71/MA-EgoQA}{\textbf{MA-EgoQA}}: question answering over egocentric videos from multiple embodied agents [\pr{A.1}].
+\item \href{https://huggingface.co/datasets/etri-vilab/holisafe-bench}{\textbf{HoliSafe-Bench}} covers five image--text safety scenarios and uses three models as safety judges~[\pr{C.17}].
+\item \href{https://huggingface.co/datasets/etri-vilab/MultihopSpatial}{\textbf{MultihopSpatial}} includes 4,500 one- to three-hop questions with target boxes, each reviewed three times~[\pr{C.18}].
+\item \href{https://huggingface.co/datasets/Chanhur/Popupbench}{\textbf{PopupBench}} tests an agent's first click on task-relevant and distracting popup dialogs~[\pr{W.7}].
+\item \href{https://huggingface.co/datasets/KangsanKim71/MA-EgoQA}{\textbf{MA-EgoQA}} evaluates question answering across egocentric videos from multiple embodied agents~[\pr{A.1}].
 \end{itemize}
 }
 \vspace{-2mm}
@@ -237,20 +245,19 @@
 \vspace{1mm}
 \small{
 \begin{itemize}[leftmargin=*, labelsep=1mm, itemsep=0mm, topsep=0mm]
-\item \textbf{Models} on Hugging Face (\href{https://huggingface.co/etri-vilab}{etri-vilab}):
-  \href{https://huggingface.co/collections/etri-vilab/safe-vlms}{safety-tuned VLMs (HoliSafe)},
+\item \textbf{Model weights} on Hugging Face (\href{https://huggingface.co/etri-vilab}{etri-vilab}) for
+  \href{https://huggingface.co/collections/etri-vilab/safe-vlms}{HoliSafe},
   \href{https://huggingface.co/etri-vilab/MultiHopSpatial-Qwen3-VL-4B-Instruct}{MultihopSpatial}, and
-  \href{https://huggingface.co/etri-vilab/Trinity-Qwen3-VL-8B-OmniScience}{Trinity} models.
-\item \textbf{VoVNet} backbone integrated into \href{https://huggingface.co/docs/timm/models/ese-vovnet}{timm}; Detectron2 implementations of
+  \href{https://huggingface.co/etri-vilab/Trinity-Qwen3-VL-8B-OmniScience}{Trinity}.
+\item \textbf{VoVNet} is available in \href{https://huggingface.co/docs/timm/models/ese-vovnet}{timm}. Detectron2 implementations include
   \href{https://github.com/youngwanLEE/vovnet-detectron2}{VoVNet} and \href{https://github.com/youngwanLEE/centermask2}{CenterMask}.
 \item \textbf{Official code} for \href{https://github.com/youngwanLEE/MPViT}{MPViT}, \href{https://github.com/youngwanLEE/rc-mae}{RC-MAE}, \href{https://github.com/youngwanLEE/sdxl-koala}{KOALA},
-  \href{https://github.com/youngwanLEE/holisafe}{HoliSafe}, and \href{https://github.com/youngwanLEE/multihopspatial}{MultihopSpatial}
-  (\href{https://github.com/youngwanLEE}{github.com/youngwanLEE}).
+  \href{https://github.com/youngwanLEE/holisafe}{HoliSafe evaluation}, and \href{https://github.com/youngwanLEE/multihopspatial}{MultihopSpatial GRPO training}.
 \end{itemize}
 }
-\vspace{-2mm}
+\clearpage
 
-\section{\textbf{Publications} \hfill \textcolor{darkblue}{\scriptsize C=Conference, J=Journal, W=Workshop, A=arXiv \quad *equal contribution, $^\dagger$corresponding author}}
+\section[Publications]{\textbf{Publications} \hfill \textcolor{darkblue}{\scriptsize C=Conference, J=Journal, W=Workshop, A=arXiv \quad *equal contribution, $^\dagger$corresponding author}}
 \vspace{0.2mm}
 \small{
 
@@ -260,6 +267,7 @@
 \pubitem{W.7} Chan Hur*, Youngjae Lee*, Hyeyoung Park, Hyung Wook Noh, \me$^\dagger$.
 \paper{https://openreview.net/forum?id=JxdrzkZn7V}{PopupBench: Diagnosing Popup Blindness in Vision--Language GUI Agents}.
 In \textit{Advances in Neural Information Processing Systems (\textbf{NeurIPS}) Workshop on Interpreting Agent Behavior (IAB)}, 2026.
+\links{\href{https://huggingface.co/datasets/Chanhur/Popupbench}{Dataset}}
 
 \pubitem{W.6} \me, Yong-Ju Lee, Sung Ju Hwang.
 \paper{https://arxiv.org/abs/2610.04469}{Trinity: Self-Evolving Vision-Language Models with a Self-Verifier}.
@@ -277,7 +285,7 @@ In \textit{European Conference on Computer Vision (\textbf{ECCV})}, 2026.
 \links{\href{https://youngwanlee.github.io/multihopspatial/}{Project} / \href{https://huggingface.co/datasets/etri-vilab/MultihopSpatial}{Dataset} / \href{https://github.com/youngwanLEE/multihopspatial}{Code}}
 
 \pubitem{C.17} \me, Kangsan Kim, Kwanyong Park, Ilchae Jung, Soojin Jang, Seanie Lee, Yong-Ju Lee, Sung Ju Hwang.
-\paper{https://www.arxiv.org/pdf/2506.04704}{HoliSafe: Holistic Safety Benchmarking and Modeling for Vision-Language Model}.
+\paper{https://arxiv.org/abs/2506.04704}{HoliSafe: Holistic Safety Benchmarking and Modeling for Vision-Language Model}.
 In \textit{IEEE/CVF Conference on Computer Vision and Pattern Recognition (\textbf{CVPR}) Findings}, 2026.
 \links{\href{https://youngwanlee.github.io/holisafe/}{Project} / \href{https://huggingface.co/datasets/etri-vilab/holisafe-bench}{Dataset} / \href{https://github.com/youngwanLEE/holisafe}{Code}}
 
@@ -479,6 +487,6 @@ In \textit{IEEE/ACM International Conference on Mobile Software Engineering and 
 }
 
 \par\vfill
-{\raggedleft\footnotesize\color{black!60}Last updated Dec 17, 2026\par}
+{\raggedleft\footnotesize\color{black!60}Last updated Dec 21, 2026\par}
 
 \end{document}
