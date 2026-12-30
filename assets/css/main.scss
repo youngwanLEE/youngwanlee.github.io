@@ -33,8 +33,9 @@ html {
   scroll-padding-top: var(--header-height);
 }
 @media (min-width: 1121px) {
-  // Scale desktop type, spacing and portrait with the content width.
-  html { font-size: clamp(95%, calc(0.19rem + 0.82vw), 150%); }
+  // Keep desktop type, spacing and portrait proportional to the content width.
+  html { font-size: clamp(90%, calc(0.25rem + 0.675vw), 118.75%); }
+  .wrap { max-width: clamp(1000px, 64%, 1440px); }
 }
 body {
   background: #fff;
@@ -71,7 +72,6 @@ button { padding: 0; background: none; border: 0; }
 }
 .wrap {
   width: calc(100% - 96px);
-  max-width: clamp(1055px, 71.25%, 1824px);
   margin-inline: auto;
 }
 .skip { position: fixed; top: -100px; left: 20px; background: white; padding: 8px; z-index: 3; }
