@@ -117,12 +117,14 @@ h1 span { color: var(--muted); font: 400 1.4375rem/1.4 system-ui, sans-serif; le
 .portrait img { display: block; width: 100%; height: 108%; object-fit: cover; object-position: top; }
 .bio { font-size: 1.125rem; line-height: 1.72; }
 .bio p { margin-top: 0.9375rem; }
-.bio p a { text-decoration: underline; text-decoration-color: #bbd5eb; }
-.bio p a:hover { text-decoration-color: currentColor; }
+.bio p a, .bio li a { text-decoration: underline; text-decoration-color: #bbd5eb; }
+.bio p a:hover, .bio li a:hover { text-decoration-color: currentColor; }
 details { margin-top: 0.875rem; }
 summary { list-style: none; width: fit-content; padding: 3px 0; }
 summary::-webkit-details-marker { display: none; }
-details p { font-size: 1rem; margin-top: 0.75rem; }
+details ul { padding-left: 1.25rem; }
+details li, details p { font-size: 1rem; margin-top: 0.75rem; }
+details li::marker { color: var(--blue); }
 .profiles { grid-column: 1 / -1; gap: 0.5625rem; flex-wrap: wrap; margin-top: 1.3125rem; }
 .profiles > * {
   display: inline-flex;
