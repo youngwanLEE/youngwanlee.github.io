@@ -1,6 +1,6 @@
 # Newest first. Keep IDs stable and use the next number within C, J, W or P.
 # Authors use * for equal contribution and † for correspondence.
-# The citation mapping contains publication metadata that differs from the display or adds bibliographic detail.
+# Keep publication metadata in citation. List case-sensitive title terms in citation.protect.
 - id: W7
   year: 2026
   bibkey: hur2026popupbench
@@ -9,6 +9,7 @@
   venue: Advances in Neural Information Processing Systems (NeurIPS) Workshop on Interpreting Agent Behavior (IAB)
   workshop_url: https://iab-agents.github.io/accepted-papers/
   citation:
+    protect: [PopupBench, GUI]
     entry: misc
   topic: Multimodal agents
   keywords:
@@ -27,6 +28,7 @@
   venue: Advances in Neural Information Processing Systems (NeurIPS) Workshop on Agentic AI for Biological Discovery (AgenticLS)
   workshop_url: https://agenticls.github.io/
   citation:
+    protect: [Trinity]
     entry: misc
   topic: Multimodal agents
   keywords:
@@ -45,6 +47,7 @@
   authors: Youngwan Lee*, Soojin Jang*, Yoorhim Cho, Seunghwan Lee, Yong-Ju Lee, Sung Ju Hwang
   venue: European Conference on Computer Vision (ECCV)
   citation:
+    protect: [MultihopSpatial]
     venue: Computer Vision -- ECCV 2026
     pages: 580--598
     doi: 10.1007/978-3-032-37447-9_32
@@ -66,6 +69,8 @@
   title: 'MA-EgoQA: Question Answering over Egocentric Videos from Multiple Embodied Agents'
   authors: Kangsan Kim, Yanlai Yang, Suji Kim, Woongyeong Yeo, Youngwan Lee, Mengye Ren, Sung Ju Hwang
   venue: arXiv preprint arXiv:2603.09827
+  citation:
+    protect: [MA-EgoQA]
   topic: Data and evaluation
   keywords:
     - Egocentric Video
@@ -79,19 +84,16 @@
 
 - id: C17
   year: 2026
+  bibkey: lee2026holisafe
   title: 'HoliSafe: Holistic Safety Benchmarking and Modeling for Vision-Language Model'
   authors: Youngwan Lee, Kangsan Kim, Kwanyong Park, Ilchae Jung, Soojin Jang, Seanie Lee, Yong-Ju Lee, Sung Ju Hwang
   venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Findings
   # https://openaccess.thecvf.com/content/CVPR2026F/html/Lee_HoliSafe_Holistic_Safety_Benchmarking_and_Modeling_for_Vision-Language_Model_CVPRF_2026_paper.html
-  bibtex: |-
-    @InProceedings{Lee_2026_CVPR,
-        author    = {Lee, Youngwan and Kim, Kangsan and Park, Kwanyong and Jung, Ilchae and Jang, Soojin and Lee, Seanie and Lee, Yong-Ju and Hwang, Sung Ju},
-        title     = {HoliSafe: Holistic Safety Benchmarking and Modeling for Vision-Language Model},
-        booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Findings},
-        month     = {June},
-        year      = {2026},
-        pages     = {5989-5998}
-    }
+  citation:
+    protect: [HoliSafe]
+    venue: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Findings
+    month: June
+    pages: 5989--5998
   topic: Data and evaluation
   keywords:
     - Multimodal Safety
@@ -112,6 +114,7 @@
   venue: International Conference on Computer Vision (ICCV) Workshop on Safe and Trustworthy Multimodal AI Systems (SaFeMM-AI)
   workshop_url: https://safemmai.github.io/
   citation:
+    protect: [SIA]
     entry: misc
   topic: Multimodal agents
   keywords:
@@ -127,6 +130,7 @@
   authors: Kangsan Kim*, Geon Park*, Youngwan Lee, Woongyeong Yeo, Sung Ju Hwang
   venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
   citation:
+    protect: [VideoICL]
     venue: 2025 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
     pages: 3295--3305
     doi: 10.1109/CVPR52734.2025.00313
@@ -147,6 +151,7 @@
   authors: Heejun Lee*, Geon Park*, Youngwan Lee*, Jaduk Suh*, Jina Kim, Wonyong Jeong, Bumsik Kim, Hyemin Lee, Myeongjae Jeon, Sung Ju Hwang
   venue: International Conference on Learning Representations (ICLR)
   citation:
+    protect: [Transformer]
     venue: International Conference on Learning Representations
     volume: 2025
     pages: 1280--1325
@@ -168,6 +173,7 @@
   authors: Jeffrey Willette, Heejun Lee, Youngwan Lee, Myeongjae Jeon, Sung Ju Hwang
   venue: International Conference on Learning Representations (ICLR)
   citation:
+    protect: [KV]
     venue: International Conference on Learning Representations
     volume: 2025
     pages: 9156--9175
@@ -192,6 +198,7 @@
   also: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshop on Generative Models for Computer Vision
   workshop_url: https://generative-vision.github.io/workshop-CVPR-24/
   citation:
+    protect: [KOALA]
     venue: Advances in Neural Information Processing Systems
     volume: 37
     pages: 51597--51633
@@ -217,6 +224,7 @@
   venue: European Conference on Computer Vision (ECCV) Workshop on Green Foundation Models
   workshop_url: https://green-fomo.github.io/ECCV2024/accepted.html
   citation:
+    protect: [DiT-Pruner, Diffusion Transformer]
     entry: misc
     note: Extended abstract
   topic: Generative models
@@ -236,6 +244,7 @@
   workshop_url: https://sites.google.com/view/t4v-cvpr24/papers
   spotlight: true
   citation:
+    protect: [PC-LoRA]
     entry: misc
   topic: Efficient AI
   keywords:
@@ -255,6 +264,7 @@
   workshop_url: https://sites.google.com/view/t4v-cvpr24/papers
   spotlight: true
   citation:
+    protect: [EVEREST]
     venue: Proceedings of the 41st International Conference on Machine Learning
     series: Proceedings of Machine Learning Research
     volume: 235
@@ -276,6 +286,7 @@
   authors: Sungjun Ahn, Hyun-Jeong Yim, Youngwan Lee, Sung-Ik Park
   venue: IEEE Transactions on Broadcasting
   citation:
+    protect: [AI]
     volume: '70'
     pages: 980--994
     number: '3'
@@ -295,6 +306,7 @@
   venue: Advances in Neural Information Processing Systems (NeurIPS) Workshop on Self-Supervised Learning - Theory and Practice
   workshop_url: https://sslneurips23.github.io/pages/accepted-paper.html
   citation:
+    protect: [Vision Transformer]
     entry: misc
     note: Preprint posted in 2024
   topic: Visual perception
@@ -331,6 +343,7 @@
   authors: Heejun Lee, Minki Kang, Youngwan Lee, Sung Ju Hwang
   venue: International Conference on Learning Representations (ICLR)
   citation:
+    protect: [Transformer]
     venue: International Conference on Learning Representations
   topic: Efficient AI
   keywords:
@@ -350,6 +363,7 @@
   authors: Youngwan Lee, Jonghee Kim, Jeffrey Willette, Sung Ju Hwang
   venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
   citation:
+    protect: [MPViT, Vision Transformer]
     venue: 2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
     pages: 7277--7286
     doi: 10.1109/CVPR52688.2022.00714
@@ -450,6 +464,7 @@
   authors: Youngwan Lee, Jongyoul Park†
   venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
   citation:
+    protect: [CenterMask]
     venue: 2020 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
     pages: 13903--13912
     doi: 10.1109/CVPR42600.2020.01392
@@ -471,6 +486,7 @@
   authors: Youngwan Lee*, Joong-won Hwang*, Sangrok Lee, Yuseok Bae, Jongyoul Park
   venue: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshop on Compact and Efficient Feature Representation and Learning in Computer Vision
   citation:
+    protect: [GPU]
     venue: 2019 IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)
     pages: 752--760
     doi: 10.1109/CVPRW.2019.00103
@@ -563,6 +579,7 @@
   authors: Youngwan Lee, Cheolyong Jang, Hakil Kim
   venue: IEEE/ACM International Conference on Mobile Software Engineering and Systems (MOBILESoft)
   citation:
+    protect: [SoC, CPU-GPU]
     venue: Proceedings of the International Conference on Mobile Software Engineering and Systems
     pages: 70--76
     doi: 10.1145/2897073.2897081

@@ -26,6 +26,6 @@
       {% endfor %}
       <button class="cite" aria-haspopup="dialog" hidden>Cite</button>
     </div>
-    <template>{% if paper.bibtex %}{{ paper.bibtex | escape }}{% else %}{% include bibtex.html %}{% endif %}</template>
+    <template>{% include bibtex.html %}</template>
   </div>
 </article>

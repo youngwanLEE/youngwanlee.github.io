@@ -1,8 +1,11 @@
 {%- assign bib = paper.citation -%}
-{%- assign bib_url = bib.url | default: paper.paper -%}
-{%- if bib.doi -%}
-  {%- assign bib_url = 'https://doi.org/' | append: bib.doi -%}
-{%- endif -%}
+{%- assign bib_title = paper.title | replace: '–', '--' -%}
+{%- for term in bib.protect -%}
+  {%- assign protected = term | prepend: '{' | append: '}' -%}
+  {%- assign bib_title = bib_title | replace: term, protected -%}
+{%- endfor -%}
+{%- comment -%}Classic BibTeX reads lowercase "won" as a surname prefix in given-name-first order.{%- endcomment -%}
+{%- assign bib_authors = paper.authors | remove: '*' | remove: '†' | replace: ', ', ' and ' | replace: 'Joong-won Hwang', 'Hwang, Joong-won' -%}
 {%- if bib.entry == 'misc' or type == 'P' -%}
   {%- assign entry = 'misc' -%}
   {%- assign venue_field = 'howpublished' -%}
@@ -14,16 +17,21 @@
   {%- assign venue_field = 'booktitle' -%}
 {%- endif -%}
 @{{ entry }}{{ '{' }}{{ paper.bibkey }},
-  title = {{ '{{' }}{{ paper.title | replace: '–', '--' | escape }}}},
-  author = {{ '{' }}{{ bib.authors | default: paper.authors | remove: '*' | remove: '†' | replace: ', ', ' and ' | escape }}},
-  {{ venue_field }} = {{ '{' }}{{ bib.venue | default: paper.venue | escape }}},
-  year = {{ '{' }}{{ bib.year | default: paper.year }}},
-{% if entry == 'misc' and paper.paper contains 'arxiv.org/abs/' %}  archivePrefix = {arXiv},
-  eprint = {{ '{' }}{{ paper.paper | split: '/' | last }}},
-{% endif -%}
-{% assign fields = 'series,volume,number,pages,doi,note' | split: ',' -%}
+  title={{ '{' }}{{ bib_title | escape }}},
+  author={{ '{' }}{{ bib_authors | escape }}},
+  {{ venue_field }}={{ '{' }}{% if entry == 'inproceedings' and bib.year and bib.year != paper.year %}{{ paper.year }} {% endif %}{{ paper.venue | escape }}},
+{% if entry == 'article' -%}
+{% assign fields = 'volume,number,pages,doi' | split: ',' -%}
 {% for field in fields -%}
-{% if bib[field] %}  {{ field }} = {{ '{' }}{{ bib[field] | escape }}},
+{% if bib[field] %}  {{ field }}={{ '{' }}{{ bib[field] | escape }}},
 {% endif -%}
-{% endfor %}  url = {{ '{' }}{{ bib_url | escape }}}
+{% endfor -%}
+{% elsif entry == 'misc' -%}
+{% if paper.paper contains 'arxiv.org/abs/' %}  archivePrefix={arXiv},
+  eprint={{ '{' }}{{ paper.paper | split: '/' | last }}},
+{% else %}  url={{ '{' }}{{ paper.paper | escape }}},
+{% endif -%}
+{% if bib.note %}  note={{ '{' }}{{ bib.note | escape }}},
+{% endif -%}
+{% endif %}  year={{ '{' }}{{ bib.year | default: paper.year }}}
 }

@@ -1,6 +1,6 @@
 ---
 permalink: /
-last_modified_at: "2026-12-21"
+last_modified_at: "2027-01-01"
 redirect_from:
   - /about/
   - /about.html

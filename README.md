@@ -10,7 +10,9 @@ The site builds with Jekyll and GitHub Pages. Install the dependencies with `bun
 - Separate author names with a comma and space. Append `*` for equal contribution or `†` for correspondence. The citation template removes these marks. The `topic`, `keywords` and `year` fields feed the search and filters. Optional resources such as Code, Project and Dataset go under `links`.
 - Edit awards and service in [_includes/service.html](_includes/service.html). Layout and interactions live in [assets/css/main.scss](assets/css/main.scss) and [assets/js/home.js](assets/js/home.js).
 
-The [publication audit](docs/publication-audit.md) lists the sources used to check each paper. When a publisher supplies a complete entry, use a literal `bibtex` block in place of `bibkey` and `citation` to preserve its exact format. The optional `citation` mapping holds the published metadata, including DOI, pages and any differences from the displayed authors, venue or year. Use `entry: misc` under `citation` for a workshop presentation that should use the BibTeX `@misc` format.
+The [publication audit](docs/publication-audit.md) lists the sources used to check each paper. Keep publisher metadata in `citation`. Cite uses the displayed author names and venue, including the conference acronym. List case-sensitive names and acronyms in `citation.protect` (for example, `[MPViT, Vision Transformer]`). Use `citation.year` when the proceedings appeared in a different year.
+
+Conference and published workshop entries contain only title, author, booktitle and year. Journals retain volume, issue, pages and DOI when available. Use `entry: misc` under `citation` for workshop presentations without proceedings. These and preprints include an arXiv identifier or a paper URL.
 
 ## Visitor map
 
